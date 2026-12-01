@@ -1,4 +1,4 @@
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+﻿<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
         schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
@@ -4160,10 +4160,10 @@ non gladio aut cruce aut bestiis punienda sunt nomina.<cc:s/>
               <cc:w lemma="platonicus" pos="ADJ">Platonici</cc:w>
               <cc:w lemma="ut" pos="CS">ut</cc:w>
               <cc:w lemma="medicus" pos="N:nom">medici</cc:w>
-              <cc:w lemma="????" pos="????">Erasistratei</cc:w>
+              <cc:w lemma="Erasistratus" pos="????">Erasistratei</cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="grammaticus" pos="N:nom">grammatici</cc:w>
-              <cc:w lemma="????" pos="????">Aristarchii</cc:w>
+              <cc:w lemma="Aristarchus" pos="????">Aristarchii</cc:w>
             </cc:s>
 Primo quidem, sectam de auctoris appellatione notari,
 utique probum usitatumque jus est, dum philosophi
@@ -7804,7 +7804,7 @@ quoque impii deprehenduntur.<cc:s n="19" parent_pid="41:1.10;2">
               <cc:w lemma="????" pos="????">Aemilio</cc:w>
               <cc:w lemma="qui" pos="REL">qui</cc:w>
               <cc:w lemma="voveo" pos="V:IND">voverat</cc:w>
-              <cc:w lemma="alburnum|alburnus" pos="N:dat">Alburno</cc:w>
+              <cc:w lemma="alburnum|alburnus" pos="N:dat"><persName type="deity" subtype="theonym" ref="#alburno">Alburno</persName></cc:w>
               <cc:w lemma="Deus" pos="N:dat">deo</cc:w>
             </cc:s> Mentior, si nunquam
 censuerant, ne qui imperator fanum, quod in proelio
@@ -7847,7 +7847,7 @@ cui esse permiserit senatus.<cc:s n="21" parent_pid="41:1.10;2">
               <cc:w lemma="populus" pos="N:dat">populo</cc:w>
               <cc:w lemma="adsolo" pos="V:IND">adsolaverunt</cc:w>
               <cc:w lemma="certe" pos="ADV">certe</cc:w>
-              <cc:w lemma="liber" pos="ADJ">Liberum</cc:w>
+              <cc:w lemma="liber" pos="ADJ"><persName type="deity" subtype="theonym" ref="#liber">Liberum</persName></cc:w>
               <cc:w lemma="pater" pos="N:acc">patrem</cc:w>
               <cc:w lemma="cum" pos="PREP">cum</cc:w>
               <cc:w lemma="sacrum" pos="N:abl">sacro</cc:w>
@@ -7867,13 +7867,13 @@ populo adsolaverunt; certe Liberum patrem cum
 sacro suo consules senatus auctoritate urbe non solummodo,
 verum tota Italia eliminaverunt.<cc:s n="22" parent_pid="41:1.10;2">
               <cc:w lemma="caeterus" pos="ADJ">Caeterum</cc:w>
-              <cc:w lemma="????" pos="????">Serapem</cc:w>
+              <cc:w lemma="Serapis" pos="????"><persName type="deity" subtype="theonym" ref="#serapis">Serapem</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="????" pos="????">Isidem</cc:w>
+              <cc:w lemma="Isis" pos="????"><persName type="deity" subtype="theonym" ref="#isis">Isidem</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="????" pos="????">Harpocratem</cc:w>
+              <cc:w lemma="Harpocrates" pos="????"><persName type="deity" subtype="theonym" ref="#harpocrates">Harpocratem</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="????" pos="????">Anubem</cc:w>
+              <cc:w lemma="Anubis" pos="????"><persName type="deity" subtype="theonym" ref="#anubis">Anubem</persName></cc:w>
               <cc:w lemma="prohibeo" pos="V:PTC:acc">prohibitos</cc:w>
               <cc:w lemma="capitolium" pos="N:abl">Capitolio</cc:w>
               <cc:w lemma="????" pos="????">Varro</cc:w>
@@ -7910,9 +7910,9 @@ restructas.<cc:s n="23" parent_pid="41:1.10;2">
               <cc:w lemma="quia" pos="CS">quia</cc:w>
               <cc:w lemma="nihil" pos="PRON">nihil</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="????" pos="????">Serape</cc:w>
+              <cc:w lemma="Serapis" pos="????"><persName type="deity" subtype="theonym" ref="#serapis">Serape</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="????" pos="????">Iside</cc:w>
+              <cc:w lemma="Isis" pos="????"><persName type="deity" subtype="theonym" ref="#isis">Iside</persName></cc:w>
               <cc:w lemma="constituo" pos="V:SUB">constituisset</cc:w>
               <cc:w lemma="potior" pos="ADJ:COM">potiorem</cc:w>
               <cc:w lemma="habeo" pos="V:IND">habuit</cc:w>
@@ -7983,7 +7983,7 @@ deprehendimini?<cc:s n="27" parent_pid="41:1.10;2">
               <cc:w lemma="enim" pos="ADV">enim</cc:w>
               <cc:w lemma="Deus" pos="N:acc">deos</cc:w>
               <cc:w lemma="qui" pos="REL">quos</cc:w>
-              <cc:w lemma="Lar" pos="N:nom">Lares</cc:w>
+              <cc:w lemma="Lar" pos="N:nom"><persName type="deity" subtype="theonym" ref="#lar">Lares</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="Penas" pos="N:nom">Penates</cc:w>
               <cc:w lemma="domesticus" pos="ADJ">domestica</cc:w>
@@ -8232,20 +8232,20 @@ praebeatis?<cc:s n="39" parent_pid="41:1.10;2">
               <cc:w lemma="sum" pos="ESSE:IND">fuit</cc:w>
               <cc:w lemma="senex" pos="N:nom">senex</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="????" pos="????">Saturno</cc:w>
+              <cc:w lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w lemma="imberbis|imberbus" pos="ADJ">imberbis</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="Apollo" pos="N:abl">Apolline</cc:w>
+              <cc:w lemma="Apollo" pos="N:abl"><persName type="deity" subtype="theonym" ref="#apollo">Apolline</persName></cc:w>
               <cc:w lemma="virgo" pos="N:voc">virgo</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="Diana" pos="N:abl">Diana</cc:w>
+              <cc:w lemma="Diana" pos="N:abl"><persName type="deity" subtype="theonym" ref="#diana">Diana</persName></cc:w>
               <cc:w lemma="figuro" pos="V:IND">figuratur</cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="miles" pos="N:nom">miles</cc:w>
               <cc:w lemma="in" pos="PREP">in</cc:w>
-              <cc:w lemma="Mars" pos="N:abl">Marte</cc:w>
+              <cc:w lemma="Mars" pos="N:abl"><persName type="deity" subtype="theonym" ref="#mars">Marte</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="Vulcanus" pos="N:abl">Vulcano</cc:w>
+              <cc:w lemma="Vulcanus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#vulcanus">Vulcano</persName></cc:w>
               <cc:w lemma="faber" pos="N:nom">faber</cc:w>
               <cc:w lemma="ferrum" pos="N:gen">ferri</cc:w>
               <cc:w lemma="consecro" pos="V:IND">consecratur</cc:w>
@@ -8430,7 +8430,7 @@ est.<cc:s n="45" parent_pid="41:1.10;2">
               <cc:w lemma="qui" pos="REL">quam</cc:w>
               <cc:w lemma="per" pos="PREP">per</cc:w>
               <cc:w lemma="ullus" pos="ADJ">ullum</cc:w>
-              <cc:w lemma="Jovis|Jupiter" pos="N:acc">Jovem</cc:w>
+              <cc:w lemma="Jovis|Jupiter" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouem</persName></cc:w>
             </cc:s> Imo jam per deos dejerandi periculum
 evanuit, potiore habita religione per Caesarem dejerandi,
 quod et ipsum ad offuscationem pertinet deorum
@@ -8628,11 +8628,11 @@ magnificando qui de eis lusit.<cc:s n="51" parent_pid="41:1.10;2">
               <cc:w lemma="quodammodo" pos="ADV">quodammodo</cc:w>
               <cc:w lemma="par" pos="ADJ">paria</cc:w>
               <cc:w lemma="committo" pos="V:IND">commisit</cc:w>
-              <cc:w lemma="Venus" pos="N:acc">Venerem</cc:w>
+              <cc:w lemma="Venus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#uenus">Venerm</persName></cc:w>
               <cc:w lemma="saucio" pos="V:IND">sauciat</cc:w>
               <cc:w lemma="sagitta" pos="N:nom">sagitta</cc:w>
               <cc:w lemma="humanus" pos="ADJ">humana</cc:w>
-              <cc:w lemma="Mars" pos="N:acc">Martem</cc:w>
+              <cc:w lemma="Mars" pos="N:acc"><persName type="deity" subtype="theonym" ref="#mars">Martem</persName></cc:w>
               <cc:w lemma="tredecim" pos="ADJ:NUM">tredecim</cc:w>
               <cc:w lemma="mensis" pos="N:abl">mensibus</cc:w>
               <cc:w lemma="in" pos="PREP">in</cc:w>
@@ -8641,7 +8641,7 @@ magnificando qui de eis lusit.<cc:s n="51" parent_pid="41:1.10;2">
               <cc:w lemma="fortasse" pos="ADV">fortasse</cc:w>
               <cc:w lemma="pereo" pos="V:PTC:nom">periturum</cc:w>
               <cc:w lemma="idem" pos="DET">eadem</cc:w>
-              <cc:w lemma="Jovis|Jupiter" pos="N:acc">Jovem</cc:w>
+              <cc:w lemma="Jovis|Jupiter" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuppiter">Iovem</persName></cc:w>
               <cc:w lemma="Poenus" pos="ADJ">poene</cc:w>
               <cc:w lemma="-" pos="V:PTC:acc">perpessum</cc:w>
               <cc:w lemma="a" pos="PREP">a</cc:w>
@@ -8652,12 +8652,12 @@ magnificando qui de eis lusit.<cc:s n="51" parent_pid="41:1.10;2">
               <cc:w lemma="lacryma" pos="N:acc">lacrymas</cc:w>
               <cc:w lemma="is" pos="PRON">ejus</cc:w>
               <cc:w lemma="super" pos="PREP">super</cc:w>
-              <cc:w lemma="????" pos="????">Sarpedonem</cc:w>
+              <cc:w lemma="Sarpedon" pos="????"><persName type="deity" subtype="theonym" ref="#sarpedon">Sarpedonem</persName></cc:w>
               <cc:w lemma="excutio" pos="V:IND">excutit</cc:w>
               <cc:w lemma="aut" pos="CC">aut</cc:w>
               <cc:w lemma="luxurio" pos="V:PTC:acc">luxuriantem</cc:w>
               <cc:w lemma="cum" pos="PREP">cum</cc:w>
-              <cc:w lemma="Juno" pos="N:abl">Junone</cc:w>
+              <cc:w lemma="Juno" pos="N:abl"><persName type="deity" subtype="theonym" ref="#iuno">Iunone</persName></cc:w>
               <cc:w lemma="????" pos="????">foendissime</cc:w>
               <cc:w lemma="induco" pos="V:IND">inducit</cc:w>
               <cc:w lemma="commendo" pos="V:PTC:abl">commendato</cc:w>
@@ -8802,7 +8802,7 @@ in illo, quod nunc reprobatur in nobis.<cc:s n="56" parent_pid="41:1.10;2">
               <cc:w lemma="trecenti" pos="ADJ:NUM">trecentos</cc:w>
               <cc:w lemma="Jovis|Jupiter" pos="N:acc">Joves</cc:w>
               <cc:w lemma="seu" pos="CC">seu</cc:w>
-              <cc:w lemma="????" pos="????">Jupiteres</cc:w>
+              <cc:w lemma="????" pos="????"><persName type="deity" subtype="theonym" ref="#iuppiter">Iupiteres</persName></cc:w>
               <cc:w lemma="dico" pos="V:GED">dicendum</cc:w>
               <cc:w lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w lemma="sine" pos="PREP">sine</cc:w>
@@ -8883,13 +8883,13 @@ coram vobis majestates in corpore impuro.<cc:s n="60" parent_pid="41:1.10;2">
 Famosum et diminutum caput imago cujuslibet dei
 vestit.<cc:s n="61" parent_pid="41:1.10;2">
               <cc:w lemma="lugeo" pos="V:IND">Luget</cc:w>
-              <cc:w lemma="sol" pos="N:nom">Sol</cc:w>
+              <cc:w lemma="sol" pos="N:nom"><persName type="deity" subtype="theonym" ref="#sol">Sol</persName></cc:w>
               <cc:w lemma="filia|filius" pos="N:acc">filium</cc:w>
               <cc:w lemma="fulmen" pos="N:abl">fulmine</cc:w>
               <cc:w lemma="-" pos="V:PTC:acc">extinctum</cc:w>
               <cc:w lemma="laeto" pos="V:PTC:abl">laetantibus</cc:w>
               <cc:w lemma="vos" pos="PRON">vobis</cc:w>
-              <cc:w lemma="????" pos="????">Cybela</cc:w>
+              <cc:w lemma="Cybele" pos="????"><persName type="deity" subtype="theonym" ref="#cybele">Cybela</persName></cc:w>
               <cc:w lemma="pastor" pos="N:acc">pastorem</cc:w>
               <cc:w lemma="suspiro" pos="V:IND">suspirat</cc:w>
               <cc:w lemma="fastidiosus" pos="ADJ">fastidiosum</cc:w>
@@ -8898,7 +8898,7 @@ vestit.<cc:s n="61" parent_pid="41:1.10;2">
               <cc:w lemma="vos" pos="PRON">vobis</cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="sustineo" pos="V:IND">sustinetis</cc:w>
-              <cc:w lemma="Jovis|Jupiter" pos="N:gen">Jovis</cc:w>
+              <cc:w lemma="Jovis|Jupiter" pos="N:gen"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouis</persName></cc:w>
               <cc:w lemma="elogium" pos="N:acc">elogia</cc:w>
               <cc:w lemma="modulor" pos="V:INF">modulari</cc:w>
             </cc:s> Luget Sol filium fulmine extinctum laetantibus
@@ -8942,7 +8942,7 @@ puniuntur.<cc:s n="63" parent_pid="41:1.10;2">
               <cc:w lemma="video" pos="V:IND">Vidimus</cc:w>
               <cc:w lemma="saepe" pos="ADV">saepe</cc:w>
               <cc:w lemma="-" pos="V:PTC:acc">castratum</cc:w>
-              <cc:w lemma="????" pos="????">Attin</cc:w>
+              <cc:w lemma="Attis" pos="????"><persName type="deity" subtype="theonym" ref="#attis">Attin</persName></cc:w>
               <cc:w lemma="Deus|dea" pos="N:acc">deum</cc:w>
               <cc:w lemma="a" pos="PREP">a</cc:w>
               <cc:w lemma="????" pos="????">Pessinunte</cc:w>
@@ -8950,7 +8950,7 @@ puniuntur.<cc:s n="63" parent_pid="41:1.10;2">
               <cc:w lemma="qui" pos="REL">qui</cc:w>
               <cc:w lemma="vivus" pos="ADJ">vivus</cc:w>
               <cc:w lemma="cremo" pos="V:IND">cremabatur</cc:w>
-              <cc:w lemma="Hercules" pos="N:acc">Herculem</cc:w>
+              <cc:w lemma="Hercules" pos="N:acc"><persName type="deity" subtype="theonym" ref="#hercules">Herculem</persName></cc:w>
               <cc:w lemma="induo" pos="V:IND">induerat</cc:w>
             </cc:s> Vidimus saepe castratum Attin
 deum a Pessinunte, et qui vivus cremabatur Herculem
@@ -8963,9 +8963,10 @@ induerat.<cc:s n="64" parent_pid="41:1.10;2">
               <cc:w lemma="Deus|dea" pos="N:abl">deis</cc:w>
               <cc:w lemma="-" pos="V:PTC:acc">lusum</cc:w>
               <cc:w lemma="qui" pos="REL">quo</cc:w>
-              <cc:w lemma="deus" pos="ADJ">Dis</cc:w>
-              <cc:w lemma="pater" pos="N:nom">Pater</cc:w>
-              <cc:w lemma="Jovis|Jupiter" pos="N:gen">Jovis</cc:w>
+              <persName type="deity" subtype="theonym" ref="#dis_pater">
+              <cc:w lemma="Dis" pos="N:nom">Dis</cc:w>
+              <cc:w lemma="pater" pos="N:nom">Pater</cc:w></persName>
+              <cc:w lemma="Jovis|Jupiter" pos="N:gen"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouis</persName></cc:w>
               <cc:w lemma="frater" pos="N:nom">frater</cc:w>
               <cc:w lemma="gladiator" pos="N:gen">gladiatorum</cc:w>
               <cc:w lemma="exsequia" pos="N:acc">exsequias</cc:w>
@@ -8973,7 +8974,7 @@ induerat.<cc:s n="64" parent_pid="41:1.10;2">
               <cc:w lemma="malleus" pos="N:abl">malleo</cc:w>
               <cc:w lemma="deduco" pos="V:IND">deducit</cc:w>
               <cc:w lemma="qui" pos="REL">quo</cc:w>
-              <cc:w lemma="Mercurius" pos="N:nom">Mercurius</cc:w>
+              <cc:w lemma="Mercurius" pos="N:nom"><persName type="deity" subtype="theonym" ref="#imercurius">Mercurius</persName></cc:w>
               <cc:w lemma="in" pos="PREP">in</cc:w>
               <cc:w lemma="calvitium" pos="N:abl">calvitio</cc:w>
               <cc:w lemma="????" pos="????">pennatulus</cc:w>
@@ -9297,7 +9298,7 @@ persona; certe negabitis vos eadem habere nobiscum?<cc:s n="10" parent_pid="41:1
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="cum" pos="PREP">cum</cc:w>
               <cc:w lemma="suus" pos="POSS">sua</cc:w>
-              <cc:w lemma="????" pos="????">Epona</cc:w>
+              <cc:w lemma="Epona" pos="????"><persName type="deity" subtype="theonym" ref="#epona">Epona</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="omnis" pos="PRON">omnia</cc:w>
               <cc:w lemma="jumentum" pos="N:acc">jumenta</cc:w>
@@ -9409,11 +9410,13 @@ forma, dum ipsum sit dei corpus.<cc:s n="3" parent_pid="41:1.12;2">
               <cc:w lemma="a" pos="PREP">a</cc:w>
               <cc:w lemma="crux" pos="N:gen">crucis</cc:w>
               <cc:w lemma="stipes" pos="N:abl">stipite</cc:w>
+              <persName type="deity" subtype="epithet" ref="#athena">
               <cc:w lemma="palla" pos="N:acc">Pallas</cc:w>
-              <cc:w lemma="Atticus" pos="ADJ">Attica</cc:w>
+              <cc:w lemma="Atticus" pos="ADJ">Attica</cc:w></persName>
               <cc:w lemma="et" pos="CC">et</cc:w>
+              <persName type="deity" subtype="epithet" ref="#isis">
               <cc:w lemma="Ceres" pos="N:nom">Ceres</cc:w>
-              <cc:w lemma="????" pos="????">Pharia</cc:w>
+              <cc:w lemma="Pharius" pos="????">Pharia</cc:w></persName>
               <cc:w lemma="qui" pos="REL">quae</cc:w>
               <cc:w lemma="sine" pos="PREP">sine</cc:w>
               <cc:w lemma="forma" pos="N:abl">forma</cc:w>
@@ -9792,7 +9795,7 @@ silvae propagantur.<cc:s n="21" parent_pid="41:1.12;2">
               <cc:w lemma="ad" pos="PREP">Ad</cc:w>
               <cc:w lemma="manifestus" pos="ADJ">manifesta</cc:w>
               <cc:w lemma="eo" pos="V:IND">jam</cc:w>
-              <cc:w lemma="victoria" pos="N:acc">Victorias</cc:w>
+              <cc:w lemma="victoria" pos="N:acc"><persName type="deity" subtype="theonym" ref="#uictoria">Victorias</persName></cc:w>
               <cc:w lemma="ut" pos="CS">ut</cc:w>
               <cc:w lemma="numen" pos="N:nom">numina</cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
@@ -9820,7 +9823,7 @@ veneramini.<cc:s n="22" parent_pid="41:1.12;2">
 cruces erunt intestina quodammodo tropaeorum.<cc:s n="23" parent_pid="41:1.12;2">
               <cc:w lemma="itaque" pos="ADV">Itaque</cc:w>
               <cc:w lemma="in" pos="PREP">in</cc:w>
-              <cc:w lemma="victoria" pos="N:abl">Victoriis</cc:w>
+              <cc:w lemma="victoria" pos="N:abl"><persName type="deity" subtype="theonym" ref="#uictoria">Victoriis</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="crux" pos="N:acc">cruces</cc:w>
               <cc:w lemma="colo" pos="V:IND">colit</cc:w>
@@ -9832,7 +9835,7 @@ cruces erunt intestina quodammodo tropaeorum.<cc:s n="23" parent_pid="41:1.12;2"
               <cc:w lemma="dejero" pos="V:IND">dejerat</cc:w>
               <cc:w lemma="signum" pos="N:acc">signa</cc:w>
               <cc:w lemma="ipse" pos="DET">ipsi</cc:w>
-              <cc:w lemma="Jovis|Jupiter" pos="N:abl">Jovi</cc:w>
+              <cc:w lemma="Jovis|Jupiter" pos="N:abl"><persName type="deity" subtype="theonym" ref="#iuppiter">Ioui</persName></cc:w>
               <cc:w lemma="praefero" pos="V:IND">praefert</cc:w>
             </cc:s>
 Itaque in Victoriis et cruces colit castrensis religio,
@@ -10029,7 +10032,7 @@ sunt a diis vestris.<cc:s n="7" parent_pid="41:1.13;2">
               <cc:w lemma="non" pos="ADV">non</cc:w>
               <cc:w lemma="longe" pos="ADV">longe</cc:w>
               <cc:w lemma="a" pos="PREP">a</cc:w>
-              <cc:w lemma="????" pos="????">Saturno</cc:w>
+              <cc:w lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="sabbatum" pos="N:abl">sabbatis</cc:w>
               <cc:w lemma="vester" pos="POSS">vestris</cc:w>
@@ -10051,7 +10054,7 @@ sumus.<cc:s/>
               <cc:w lemma="novus" pos="ADJ">Nova</cc:w>
               <cc:w lemma="jam" pos="ADV">jam</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="Deus" pos="N:abl">Deo</cc:w>
+              <cc:w lemma="Deus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#deus">Deo</persName></cc:w>
               <cc:w lemma="noster" pos="POSS">nostro</cc:w>
               <cc:w lemma="fama" pos="N:nom">fama</cc:w>
               <cc:w lemma="suggero" pos="V:IND">suggessit</cc:w>
@@ -10231,7 +10234,7 @@ denotatis?<cc:s/>
           <p cc:pid="41:1.15;2">
             <cc:s n="1" parent_pid="41:1.15;2">
               <cc:w lemma="plus" pos="ADJ">Plures</cc:w>
-              <cc:w lemma="????" pos="????">Onocoetae</cc:w>
+              <cc:w lemma="Onocoetes" pos="????"><persName type="deity" subtype="epithet" ref="#onocoetes">Onocoetae</persName></cc:w>
               <cc:w lemma="penes" pos="PREP">penes</cc:w>
               <cc:w lemma="vos" pos="PRON">vos</cc:w>
               <cc:w lemma="deprehendo" pos="V:IND">deprehenduntur</cc:w>
@@ -12802,7 +12805,7 @@ passivis judicetur; haberi enim debet, sicut
 est, certa, integra, communis, quia scilicet omnium.<cc:s n="23" parent_pid="41:2.1;2">
               <cc:w lemma="caeterus" pos="ADJ">Caeterum</cc:w>
               <cc:w lemma="qui" pos="REL">quem</cc:w>
-              <cc:w lemma="Deus|dea" pos="N:acc">Deum</cc:w>
+              <cc:w lemma="deus" pos="????"><persName type="deity" subtype="theonym" ref="#deus">Deum</persName></cc:w>
               <cc:w lemma="credo" pos="V:SUB">credam</cc:w>
             </cc:s>
 Caeterum quem Deum credam?<cc:s n="24" parent_pid="41:2.1;2">
@@ -12897,7 +12900,7 @@ deum ignoret?<cc:s n="4" parent_pid="41:2.2;2">
               <cc:w lemma="sapientia" pos="N:gen">sapientiae</cc:w>
               <cc:w lemma="metus" pos="N:nom">metus</cc:w>
               <cc:w lemma="in" pos="PREP">in</cc:w>
-              <cc:w lemma="Deus|dea" pos="N:acc">Deum</cc:w>
+              <cc:w lemma="Deus|dea" pos="N:acc"><persName type="deity" subtype="theonym" ref="#deus">Deum</persName></cc:w>
             </cc:s> . . . . divina alias enuntiatio Salomonis <note cc:paratext="true">(Prov. IX. 10; Ps. XI. 10)</note>:
 Initium, inquit, sapientiae
 metus in Deum.<cc:s n="5" parent_pid="41:2.2;2">
@@ -12914,7 +12917,7 @@ metus in Deum.<cc:s n="5" parent_pid="41:2.2;2">
 quis enim timebitquod ignorat?<cc:s n="6" parent_pid="41:2.2;2">
               <cc:w lemma="ita" pos="ADV">Ita</cc:w>
               <cc:w lemma="qui" pos="REL">qui</cc:w>
-              <cc:w lemma="Deus|dea" pos="N:acc">Deum</cc:w>
+              <cc:w lemma="Deus|dea" pos="N:acc"><persName type="deity" subtype="theonym" ref="#deus">Deum</persName></cc:w>
               <cc:w lemma="timeo" pos="V:SUB">timuerit</cc:w>
               <cc:w lemma="omnis" pos="PRON">omnium</cc:w>
               <cc:w lemma="notitia" pos="N:acc">notitiam</cc:w>
@@ -13094,7 +13097,7 @@ Platonici.<cc:s n="12" parent_pid="41:2.2;2">
               <cc:w lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w lemma="metus" pos="N:abl">metu</cc:w>
               <cc:w lemma="in" pos="PREP">in</cc:w>
-              <cc:w lemma="Deus|dea" pos="N:acc">Deum</cc:w>
+              <cc:w lemma="Deus|dea" pos="N:acc"><persName type="deity" subtype="theonym" ref="#deus">Deum</persName></cc:w>
             </cc:s> Quem non penitus admiserant, neque
 nosse potuerunt, neque timere, nec inde sapere,
 exorbitantes scilicet ab initio sapientiae, id est, metu
@@ -13163,7 +13166,7 @@ nihil renuntiavit.<cc:s n="18" parent_pid="41:2.2;2">
             </cc:s> Socrates ipse deos istos quasi
 certus negabat.<cc:s n="19" parent_pid="41:2.2;2">
               <cc:w lemma="idem" pos="DET">Idem</cc:w>
-              <cc:w lemma="????" pos="????">Aesculapio</cc:w>
+              <cc:w lemma="Aesculapius" pos="????"><persName type="deity" subtype="theonym" ref="#aesculapius">Aesculapio</persName></cc:w>
               <cc:w lemma="gallinaceus" pos="ADJ">gallinaceum</cc:w>
               <cc:w lemma="seco" pos="V:INF">secari</cc:w>
               <cc:w lemma="quasi" pos="CS">quasi</cc:w>
@@ -13180,7 +13183,7 @@ quasi certus jubebat.<cc:s n="20" parent_pid="41:2.2;2">
               <cc:w lemma="inconstans" pos="ADJ">inconstans</cc:w>
               <cc:w lemma="definio" pos="V:GER">definiendi</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="Deus" pos="N:abl">Deo</cc:w>
+              <cc:w lemma="Deus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#deus">Deo</persName></cc:w>
               <cc:w lemma="philosophia" pos="N:nom">philosophia</cc:w>
               <cc:w lemma="deprehendo" pos="V:IND">deprehenditur</cc:w>
               <cc:w lemma="qui" pos="REL">quem</cc:w>
@@ -13238,7 +13241,7 @@ solem, lunam .<cc:s n="25" parent_pid="41:2.2;2">
               <cc:w lemma="non" pos="ADV">non</cc:w>
               <cc:w lemma="compareo" pos="V:SUB">compareat</cc:w>
               <cc:w lemma="ut" pos="CS">ut</cc:w>
-              <cc:w lemma="Neptunus" pos="N:acc">Neptunum</cc:w>
+              <cc:w lemma="Neptunus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#neptunus">Neptunum</persName></cc:w>
               <cc:w lemma="reliquus" pos="ADJ">reliquam</cc:w>
               <cc:w lemma="qui" pos="REL">quae</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
@@ -13248,7 +13251,7 @@ solem, lunam .<cc:s n="25" parent_pid="41:2.2;2">
               <cc:w lemma="transeo" pos="V:INF">transisse</cc:w>
               <cc:w lemma="dico" pos="V:IND">dicitur</cc:w>
               <cc:w lemma="ut" pos="CS">ut</cc:w>
-              <cc:w lemma="Hercules" pos="N:acc">Herculem</cc:w>
+              <cc:w lemma="Hercules" pos="N:acc"><persName type="deity" subtype="theonym" ref="#hercules">Herculem</persName></cc:w>
               <cc:w lemma="????" pos="????">Amphiaram</cc:w>
             </cc:s> . . . . aliam, quae non compareat, ut
 Neptunum, reliquam, quae de hominibus ad divinitatem
@@ -13263,18 +13266,18 @@ transisse dicitur, ut Herculem, Amphiaram.<cc:s n="26" parent_pid="41:2.2;2">
               <cc:w lemma="astrum" pos="N:acc">Astra</cc:w>
               <cc:w lemma="????" pos="????">Titaneos</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="coelum|coelus" pos="N:abl">Coelo</cc:w>
+              <cc:w lemma="coelum|coelus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#coelum">Coelo</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="terra" pos="N:abl">Terra</cc:w>
+              <cc:w lemma="terra" pos="N:abl"><persName type="deity" subtype="theonym" ref="#terra">Terra</persName></cc:w>
               <cc:w lemma="ex" pos="PREP">ex</cc:w>
               <cc:w lemma="hic" pos="DIMOS">his</cc:w>
-              <cc:w lemma="????" pos="????">Saturno</cc:w>
+              <cc:w lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="ops" pos="N:abl">Ope</cc:w>
-              <cc:w lemma="Neptunus" pos="N:acc">Neptunum</cc:w>
-              <cc:w lemma="Jovis|Jupiter" pos="N:acc">Jovem</cc:w>
+              <cc:w lemma="ops" pos="N:abl"><persName type="deity" subtype="theonym" ref="#ops">Ope</persName></cc:w>
+              <cc:w lemma="Neptunus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#neptunus">Neptunum</persName></cc:w>
+              <cc:w lemma="Jovis|Jupiter" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouem</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="Orcus|orca" pos="N:acc">Orcum</cc:w>
+              <cc:w lemma="Orcus|orca" pos="N:acc"><persName type="deity" subtype="theonym" ref="#orcus">Orcum</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="caeterus" pos="ADJ">caeteram</cc:w>
               <cc:w lemma="successio" pos="N:acc">successionem</cc:w>
@@ -13293,9 +13296,9 @@ caeteram successionem.<cc:s n="27" parent_pid="41:2.2;2">
               <cc:w lemma="????" pos="????">Titanios</cc:w>
               <cc:w lemma="qui" pos="REL">qui</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
-              <cc:w lemma="coelum|coelus" pos="N:abl">Coelo</cc:w>
+              <cc:w lemma="coelum|coelus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#coelum">Coelo</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="terra" pos="N:abl">Terra</cc:w>
+              <cc:w lemma="terra" pos="N:abl"><persName type="deity" subtype="theonym" ref="#terra">Terra</persName></cc:w>
             </cc:s> Xenocrates Academicus bifariam
 facit, Olympios et Titanios, qui de Coelo et
 Terra.<cc:s n="28" parent_pid="41:2.2;2">
@@ -13304,12 +13307,12 @@ Terra.<cc:s n="28" parent_pid="41:2.2;2">
               <cc:w lemma="quatuor" pos="ADJ:NUM">quatuor</cc:w>
               <cc:w lemma="Deus" pos="N:acc">deos</cc:w>
               <cc:w lemma="credo" pos="V:IND">credunt</cc:w>
-              <cc:w lemma="sol" pos="N:acc">Solem</cc:w>
+              <cc:w lemma="sol" pos="N:acc"><persName type="deity" subtype="theonym" ref="#sol">Solem</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="luna" pos="N:acc">Lunam</cc:w>
-              <cc:w lemma="coelum|coelus" pos="N:acc">Coelum</cc:w>
+              <cc:w lemma="luna" pos="N:acc"><persName type="deity" subtype="theonym" ref="#luna">Lunam</persName></cc:w>
+              <cc:w lemma="coelum|coelus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
               <cc:w lemma="ac" pos="CC">ac</cc:w>
-              <cc:w lemma="terra" pos="N:acc">Terram</cc:w>
+              <cc:w lemma="terra" pos="N:acc"><persName type="deity" subtype="theonym" ref="#terra">Terram</persName></cc:w>
             </cc:s> Aegyptiorum plerique quatuor deos credunt,
 Solem et Lunam, Coelum ac Terram.<cc:s n="29" parent_pid="41:2.2;2">
               <cc:w lemma="cum" pos="PREP">Cum</cc:w>
@@ -13410,7 +13413,7 @@ fulgura proficiscitur, mundus emoritur.<cc:s/>
               <cc:w lemma="Deus" pos="N:acc">deos</cc:w>
               <cc:w lemma="nascor" pos="V:PTC:acc">natos</cc:w>
               <cc:w lemma="allego" pos="V:SUB">alleget</cc:w>
-              <cc:w lemma="Deus" pos="N:gen">Dei</cc:w>
+              <cc:w lemma="Deus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#deus">Dei</persName></cc:w>
               <cc:w lemma="enim" pos="ADV">enim</cc:w>
               <cc:w lemma="nonnisi" pos="CS">nonnisi</cc:w>
               <cc:w lemma="de" pos="PREP">de</cc:w>
@@ -13637,7 +13640,7 @@ censetur.<cc:s n="7" parent_pid="41:2.3;2">
               <cc:w lemma="habeo" pos="V:GED">habendus</cc:w>
               <cc:w lemma="qui" pos="REL">quod</cc:w>
               <cc:w lemma="ut" pos="CS">ut</cc:w>
-              <cc:w lemma="Deus" pos="N:nom">Deus</cc:w>
+              <cc:w lemma="Deus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#deus">Deus</persName></cc:w>
               <cc:w lemma="neque" pos="CC">neque</cc:w>
               <cc:w lemma="initium" pos="N:nom">initium</cc:w>
               <cc:w lemma="neque" pos="CC">neque</cc:w>
@@ -13656,7 +13659,7 @@ censetur.<cc:s n="7" parent_pid="41:2.3;2">
               <cc:w lemma="Stoicus" pos="ADJ">stoici</cc:w>
               <cc:w lemma="nego" pos="V:SUB">negent</cc:w>
               <cc:w lemma="quisquam" pos="PRON">quicquam</cc:w>
-              <cc:w lemma="Deus" pos="N:dat">Deo</cc:w>
+              <cc:w lemma="Deus" pos="N:dat"><persName type="deity" subtype="theonym" ref="#deus">Deo</persName></cc:w>
               <cc:w lemma="nascor" pos="V:INF">nasci</cc:w>
             </cc:s> Si vero institutus omnino non est ac propterea
 deus habendus, quod ut Deus neque initium
@@ -13674,7 +13677,7 @@ negent quicquam Deo nasci?<cc:s n="8" parent_pid="41:2.3;2">
               <cc:w lemma="Deus" pos="N:acc">deos</cc:w>
               <cc:w lemma="????" pos="????">baberi</cc:w>
               <cc:w lemma="cum" pos="PREP">cum</cc:w>
-              <cc:w lemma="Deus|dea" pos="N:acc">Deum</cc:w>
+              <cc:w lemma="Deus|dea" pos="N:acc"><persName type="deity" subtype="theonym" ref="#deus">Deum</persName></cc:w>
               <cc:w lemma="nego" pos="V:SUB">negent</cc:w>
               <cc:w lemma="nascor" pos="V:INF">nasci</cc:w>
             </cc:s> Item, quomodo volunt,
@@ -13703,7 +13706,7 @@ Deum negent nasci?<cc:s n="9" parent_pid="41:2.3;2">
               <cc:w lemma="adversus" pos="PREP">adversus</cc:w>
               <cc:w lemma="nego" pos="V:PTC:acc">negatam</cc:w>
               <cc:w lemma="generatio" pos="N:acc">generationem</cc:w>
-              <cc:w lemma="Deus" pos="N:gen">Dei</cc:w>
+              <cc:w lemma="Deus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#deus">Dei</persName></cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
               <cc:w lemma="nativitas" pos="N:acc">nativitatem</cc:w>
               <cc:w lemma="frustra" pos="ADV">frustra</cc:w>
@@ -13988,7 +13991,7 @@ Motatorem dico coelestium rerum.<cc:s n="24" parent_pid="41:2.3;2">
               <cc:w lemma="ille" pos="DIMOS">illa</cc:w>
               <cc:w lemma="non" pos="ADV">non</cc:w>
               <cc:w lemma="statim" pos="ADV">statim</cc:w>
-              <cc:w lemma="Deus" pos="N:gen">Dei</cc:w>
+              <cc:w lemma="Deus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#deus">Dei</persName></cc:w>
               <cc:w lemma="quia" pos="CS">quia</cc:w>
               <cc:w lemma="animal" pos="N:nom">animalia</cc:w>
               <cc:w lemma="ita" pos="ADV">ita</cc:w>
@@ -14324,7 +14327,7 @@ potestate?<cc:s n="12" parent_pid="41:2.4;2">
               <cc:w lemma="materia" pos="N:acc">materiam</cc:w>
               <cc:w lemma="mundialis" pos="ADJ">mundialem</cc:w>
               <cc:w lemma="a" pos="PREP">a</cc:w>
-              <cc:w lemma="Deus" pos="N:abl">Deo</cc:w>
+              <cc:w lemma="Deus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#deus">Deo</persName></cc:w>
               <cc:w lemma="separo" pos="V:IND">separat</cc:w>
               <cc:w lemma="vel" pos="CC">vel</cc:w>
               <cc:w lemma="is" pos="DET">eum</cc:w>
@@ -14342,7 +14345,7 @@ mel per favos transisse dicit.<cc:s n="13" parent_pid="41:2.4;2">
               <cc:w lemma="itaque" pos="ADV">Itaque</cc:w>
               <cc:w lemma="materia" pos="N:nom">materia</cc:w>
               <cc:w lemma="et" pos="CC">et</cc:w>
-              <cc:w lemma="Deus" pos="N:nom">Deus</cc:w>
+              <cc:w lemma="Deus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#deus">Deus</persName></cc:w>
               <cc:w lemma="duo" pos="ADJ:NUM">duo</cc:w>
               <cc:w lemma="vocabulum" pos="N:acc">vocabula</cc:w>
               <cc:w lemma="duo" pos="ADJ:NUM">duae</cc:w>
@@ -15077,14 +15080,14 @@ elementorum .<cc:s n="23" parent_pid="41:2.5;2">
               <cc:w lemma="potestas" pos="N:gen">potestatis</cc:w>
             </cc:s> . . . operis eorum quas facis potestatis.<cc:s n="24" parent_pid="41:2.5;2">
               <cc:w lemma="sed" pos="CC">Sed</cc:w>
-              <cc:w lemma="Deus" pos="N:gen">Dei</cc:w>
+              <cc:w lemma="Deus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#deus">Dei</persName></cc:w>
               <cc:w lemma="non" pos="ADV">non</cc:w>
               <cc:w lemma="servio" pos="V:IND">serviunt</cc:w>
               <cc:w lemma="is" pos="DET">ea</cc:w>
               <cc:w lemma="igitur" pos="CS">igitur</cc:w>
               <cc:w lemma="qui" pos="REL">quae</cc:w>
               <cc:w lemma="servio" pos="V:IND">serviunt</cc:w>
-              <cc:w lemma="Deus" pos="N:gen">Dei</cc:w>
+              <cc:w lemma="Deus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#deus">Dei</persName></cc:w>
               <cc:w lemma="non" pos="ADV">non</cc:w>
               <cc:w lemma="sum" pos="ESSE:IND">sunt</cc:w>
             </cc:s>
@@ -15463,7 +15466,7 @@ Sed enim si ad mythic .<cc:s n="5" parent_pid="41:2.7;2">
               <cc:w lemma="super" pos="PREP">super</cc:w>
               <cc:w lemma="homo" pos="N:acc">hominem</cc:w>
               <cc:w lemma="credo" pos="V:SUB">credas</cc:w>
-              <cc:w lemma="Deus" pos="N:dat">Deo</cc:w>
+              <cc:w lemma="Deus" pos="N:dat"><persName type="deity" subtype="theonym" ref="#deus">Deo</persName></cc:w>
               <cc:w lemma="proximus" pos="N:acc">proximum</cc:w>
             </cc:s> . . tes, melius jam
 <pb n="0594B"/>

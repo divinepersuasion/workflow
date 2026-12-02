@@ -15654,7 +15654,7 @@ sapere?<cc:s n="16" parent_pid="41:2.7;2">
               <cc:w xml:id="w10324" lemma="comes" pos="N:nom">comites</cc:w>
               <cc:w xml:id="w10325" lemma="qui" pos="REL">quam</cc:w>
               <cc:w xml:id="w10326" lemma="summum" pos="N:loc">summi</cc:w>
-              <cc:w xml:id="w10327" lemma="Deus" pos="N:gen">Dei</cc:w>
+              <cc:w xml:id="w10327" lemma="Deus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#deus">Dei</persName></cc:w>
             </cc:s> Mundiores erunt regum et principum
 comites quam summi Dei?<cc:s n="17" parent_pid="41:2.7;2">
               <cc:w xml:id="w10328" lemma="atquin" pos="CC">Atquin</cc:w>
@@ -15877,17 +15877,17 @@ quaenam disposueritis?<cc:s n="33" parent_pid="41:2.7;2">
               <cc:w xml:id="w10502" lemma="cur" pos="ADV">Cur</cc:w>
               <cc:w xml:id="w10503" lemma="rapio" pos="V:IND">rapitur</cc:w>
               <cc:w xml:id="w10504" lemma="sacerdos" pos="N:nom">sacerdos</cc:w>
-              <cc:w xml:id="w10505" lemma="Ceres" pos="N:gen">Cereris</cc:w>
+              <cc:w xml:id="w10505" lemma="Ceres" pos="N:gen"><persName type="deity" subtype="theonym" ref="#ceres">Cereris</persName></cc:w>
               <cc:w xml:id="w10506" lemma="si" pos="CS">si</cc:w>
               <cc:w xml:id="w10507" lemma="non" pos="ADV">non</cc:w>
               <cc:w xml:id="w10508" lemma="talis" pos="ADJ">tale</cc:w>
-              <cc:w xml:id="w10509" lemma="Ceres" pos="N:nom">Ceres</cc:w>
+              <cc:w xml:id="w10509" lemma="Ceres" pos="N:nom"><persName type="deity" subtype="theonym" ref="#ceres">Ceres</persName></cc:w>
               <cc:w xml:id="w10510" lemma="pando|patior" pos="V:PTC:nom">passa</cc:w>
               <cc:w xml:id="w10511" lemma="sum" pos="ESSE:IND">est</cc:w>
             </cc:s> Cur rapitur sacerdos Cereris,
 si non tale Ceres passa est?<cc:s n="34" parent_pid="41:2.7;2">
               <cc:w xml:id="w10512" lemma="cur" pos="ADV">Cur</cc:w>
-              <cc:w xml:id="w10513" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w10513" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w10514" lemma="alienus" pos="ADJ">alieni</cc:w>
               <cc:w xml:id="w10515" lemma="liber" pos="ADJ">liberi</cc:w>
               <cc:w xml:id="w10516" lemma="immolo" pos="V:IND">immolantur</cc:w>
@@ -15898,7 +15898,7 @@ si non tale Ceres passa est?<cc:s n="34" parent_pid="41:2.7;2">
             </cc:s> Cur Saturno alieni
 liberi immolantur, si ille suis pepercit?<cc:s n="35" parent_pid="41:2.7;2">
               <cc:w xml:id="w10521" lemma="cur" pos="ADV">Cur</cc:w>
-              <cc:w xml:id="w10522" lemma="idea" pos="N:nom">Ideae</cc:w>
+              <cc:w xml:id="w10522" lemma="idea" pos="N:nom"><persName type="deity" subtype="periphrasis" ref="cybele">Ideae</persName></cc:w>
               <cc:w xml:id="w10523" lemma="masculus" pos="ADJ">masculus</cc:w>
               <cc:w xml:id="w10524" lemma="amputo" pos="V:IND">amputatur</cc:w>
               <cc:w xml:id="w10525" lemma="si" pos="CS">si</cc:w>
@@ -15915,7 +15915,7 @@ liberi immolantur, si ille suis pepercit?<cc:s n="35" parent_pid="41:2.7;2">
 masculus amputatur, si nullus illi fastidiosior adolescens
 libidinis frustatae dolore castratus est?<cc:s n="36" parent_pid="41:2.7;2">
               <cc:w xml:id="w10535" lemma="cur" pos="ADV">Cur</cc:w>
-              <cc:w xml:id="w10536" lemma="????" pos="????">Herculeum</cc:w>
+              <cc:w xml:id="w10536" lemma="Herculeus" pos="????"><persName type="deity" subtype="theonym" ref="#hercules">Herculeum</persName></cc:w>
               <cc:w xml:id="w10537" lemma="polluctus" pos="ADJ">polluctum</cc:w>
               <cc:w xml:id="w10538" lemma="mulier" pos="N:nom">mulieres</cc:w>
               <cc:w xml:id="w10539" lemma="????" pos="????">Lanuvinae</cc:w>
@@ -16004,7 +16004,7 @@ deos.<cc:s/>
  Superest gentile illud genus inter populos deorum,
 quos libidine sumptos, non pro notitia veritatis,
 docet privata notitia.<cc:s n="2" parent_pid="41:2.8;2">
-              <cc:w xml:id="w10599" lemma="Deus|dea" pos="N:acc">Deum</cc:w>
+              <cc:w xml:id="w10599" lemma="Deus|dea" pos="N:acc"><persName type="deity" subtype="theonym" ref="#deus">Deum</persName></cc:w>
               <cc:w xml:id="w10600" lemma="ergo" pos="ADV">ergo</cc:w>
               <cc:w xml:id="w10601" lemma="existimo" pos="V:IND">existimo</cc:w>
               <cc:w xml:id="w10602" lemma="ubique" pos="ADV">ubique</cc:w>
@@ -16070,35 +16070,35 @@ quam etiam fama destituit?<cc:s n="5" parent_pid="41:2.8;2">
               <cc:w xml:id="w10651" lemma="visus" pos="N:abl">visu</cc:w>
               <cc:w xml:id="w10652" lemma="vel" pos="CC">vel</cc:w>
               <cc:w xml:id="w10653" lemma="auditus" pos="N:abl">auditu</cc:w>
-              <cc:w xml:id="w10654" lemma="????" pos="????">Atagartin</cc:w>
+              <cc:w xml:id="w10654" lemma="Atargatis" pos="????"><persName type="deity" subtype="theonym" ref="#atargatis">Atargatin</persName></cc:w>
               <cc:w xml:id="w10655" lemma="Syrus" pos="N:gen">Syrorum</cc:w>
-              <cc:w xml:id="w10656" lemma="coelestis" pos="N:acc">Coelestem</cc:w>
+              <cc:w xml:id="w10656" lemma="coelestis" pos="N:acc"><persName type="deity" subtype="theonym" ref="#coelestis">Coelestem</persName></cc:w>
               <cc:w xml:id="w10657" lemma="Afer" pos="N:gen">Afrorum</cc:w>
-              <cc:w xml:id="w10658" lemma="????" pos="????">Varsutinam</cc:w>
+              <cc:w xml:id="w10658" lemma="Varsutinus" pos="????"><persName type="deity" subtype="theonym" ref="#uarsutinus">Varsutinam</persName></cc:w>
               <cc:w xml:id="w10659" lemma="Maurus" pos="N:gen">Maurorum</cc:w>
-              <cc:w xml:id="w10660" lemma="????" pos="????">Obodan</cc:w>
+              <cc:w xml:id="w10660" lemma="Obodas" pos="????"><persName type="deity" subtype="theonym" ref="#obodas">Obodan</persName></cc:w>
               <cc:w xml:id="w10661" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w10662" lemma="????" pos="????">Dusaren</cc:w>
+              <cc:w xml:id="w10662" lemma="Dusares" pos="????"><persName type="deity" subtype="theonym" ref="#dusares">Dusaren</persName></cc:w>
               <cc:w xml:id="w10663" lemma="Arabs" pos="N:gen">Arabum</cc:w>
-              <cc:w xml:id="w10664" lemma="????" pos="????">Belenum</cc:w>
+              <cc:w xml:id="w10664" lemma="Belenus" pos="????"><persName type="deity" subtype="theonym" ref="#belenus">Belenum</persName></cc:w>
               <cc:w xml:id="w10665" lemma="????" pos="????">Noricum</cc:w>
               <cc:w xml:id="w10666" lemma="vel" pos="CC">vel</cc:w>
               <cc:w xml:id="w10667" lemma="qui" pos="REL">quos</cc:w>
               <cc:w xml:id="w10668" lemma="????" pos="????">Varro</cc:w>
               <cc:w xml:id="w10669" lemma="pono" pos="V:IND">ponit</cc:w>
               <cc:w xml:id="w10670" lemma="????" pos="????">Casiniensium</cc:w>
-              <cc:w xml:id="w10671" lemma="????" pos="????">Delventinum</cc:w>
+              <cc:w xml:id="w10671" lemma="Deluentinus" pos="????"><persName type="deity" subtype="theonym" ref="#deluentinus">Deluentinum</persName></cc:w>
               <cc:w xml:id="w10672" lemma="????" pos="????">Narniensium</cc:w>
-              <cc:w xml:id="w10673" lemma="????" pos="????">Visidianum</cc:w>
+              <cc:w xml:id="w10673" lemma="Visidianum" pos="????"><persName type="deity" subtype="theonym" ref="#uisidianum">Visidianum</persName></cc:w>
               <cc:w xml:id="w10674" lemma="Atheniensis" pos="N:gen">Atheniensium</cc:w>
-              <cc:w xml:id="w10675" lemma="????" pos="????">Numentinum</cc:w>
+              <cc:w xml:id="w10675" lemma="Numentinus" pos="????"><persName type="deity" subtype="theonym" ref="#numentinus">Numentinum</persName></cc:w>
               <cc:w xml:id="w10676" lemma="aesculanus" pos="ADJ">Aesculanorum</cc:w>
-              <cc:w xml:id="w10677" lemma="????" pos="????">Anchariam</cc:w>
+              <cc:w xml:id="w10677" lemma="Ancharia" pos="????"><persName type="deity" subtype="theonym" ref="#ancharia">Anchariam</persName></cc:w>
               <cc:w xml:id="w10678" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w10679" lemma="quam" pos="ADV">quam</cc:w>
               <cc:w xml:id="w10680" lemma="praevenio" pos="V:SUB">praevenerim</cc:w>
               <cc:w xml:id="w10681" lemma="????" pos="????">Volsiniensium</cc:w>
-              <cc:w xml:id="w10682" lemma="????" pos="????">Nortiam</cc:w>
+              <cc:w xml:id="w10682" lemma="Nortia" pos="????"><persName type="deity" subtype="theonym" ref="#nortia">Nortiam</persName></cc:w>
               <cc:w xml:id="w10683" lemma="qui" pos="REL">quorum</cc:w>
               <cc:w xml:id="w10684" lemma="ne" pos="ADV">ne</cc:w>
               <cc:w xml:id="w10685" lemma="nomen" pos="N:gen">nominum</cc:w>
@@ -16198,7 +16198,7 @@ aut Graecia, verum totus orbis .<cc:s n="11" parent_pid="41:2.8;2">
 de cujus statu quid conjici potest apud nostras litteras
 ut verisimile videtur positum est.<cc:s n="12" parent_pid="41:2.8;2">
               <cc:w xml:id="w10756" lemma="nam" pos="CC">Nam</cc:w>
-              <cc:w xml:id="w10757" lemma="????" pos="????">Serapis</cc:w>
+              <cc:w xml:id="w10757" lemma="Serapis" pos="????"><persName type="deity" subtype="theonym" ref="#serapis">Serapis</persName></cc:w>
               <cc:w xml:id="w10758" lemma="iste" pos="DIMOS">iste</cc:w>
               <cc:w xml:id="w10759" lemma="quidam" pos="PRON">quidam</cc:w>
               <cc:w xml:id="w10760" lemma="olim" pos="ADV">olim</cc:w>
@@ -16358,7 +16358,7 @@ sanctum semper necessarium probavit.<cc:s n="19" parent_pid="41:2.8;2">
 universae Aegypto et frumentandae et exinde curandae
 eum praefecit.<cc:s n="20" parent_pid="41:2.8;2">
               <cc:w xml:id="w10887" lemma="hic" pos="DIMOS">Hunc</cc:w>
-              <cc:w xml:id="w10888" lemma="????" pos="????">Serapidem</cc:w>
+              <cc:w xml:id="w10888" lemma="Serapis" pos="????"><persName type="deity" subtype="theonym" ref="#serapis">Serapidem</persName></cc:w>
               <cc:w xml:id="w10889" lemma="ex" pos="PREP">ex</cc:w>
               <cc:w xml:id="w10890" lemma="suggestus" pos="N:abl">suggestu</cc:w>
               <cc:w xml:id="w10891" lemma="qui" pos="REL">quo</cc:w>
@@ -16411,7 +16411,7 @@ quibus per ambitum notatur, apparet.<cc:s n="21" parent_pid="41:2.8;2">
               <cc:w xml:id="w10932" lemma="compresso" pos="V:IND">compressatur</cc:w>
               <cc:w xml:id="w10933" lemma="Aegyptius" pos="ADJ">Aegyptiorum</cc:w>
               <cc:w xml:id="w10934" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w10935" lemma="????" pos="????">Fariam</cc:w>
+              <cc:w xml:id="w10935" lemma="pharius" pos="????"><persName type="deity" subtype="epithet" ref="#isis">Fariam</persName></cc:w>
               <cc:w xml:id="w10936" lemma="adjungo" pos="V:IND">adjungunt</cc:w>
               <cc:w xml:id="w10937" lemma="qui" pos="REL">quam</cc:w>
               <cc:w xml:id="w10938" lemma="filia" pos="N:acc">filiam</cc:w>
@@ -16455,7 +16455,7 @@ filiam quoque in matrimonium ei dederat.<cc:s n="22" parent_pid="41:2.8;2">
               <cc:w xml:id="w10969" lemma="facies" pos="N:acc">faciem</cc:w>
               <cc:w xml:id="w10970" lemma="in" pos="PREP">in</cc:w>
               <cc:w xml:id="w10971" lemma="unus" pos="ADJ:NUM">unum</cc:w>
-              <cc:w xml:id="w10972" lemma="????" pos="????">Anubin</cc:w>
+              <cc:w xml:id="w10972" lemma="Anubis" pos="????"><persName type="deity" subtype="theonym" ref="#anubis">Anubin</persName></cc:w>
               <cc:w xml:id="w10973" lemma="confero" pos="V:IND">contulerunt</cc:w>
               <cc:w xml:id="w10974" lemma="in" pos="PREP">in</cc:w>
               <cc:w xml:id="w10975" lemma="qui" pos="REL">quo</cc:w>
@@ -16934,14 +16934,14 @@ eorum adversus liberos et conjuges et omne pignus
 suum dejerant.<cc:s n="27" parent_pid="41:2.9;2">
               <cc:w xml:id="w11351" lemma="consecro" pos="V:IND">Consecrat</cc:w>
               <cc:w xml:id="w11352" lemma="filia|filius" pos="N:acc">filium</cc:w>
-              <cc:w xml:id="w11353" lemma="Venus" pos="N:gen">Veneris</cc:w>
+              <cc:w xml:id="w11353" lemma="Venus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#uenus">Veneris</persName></cc:w>
               <cc:w xml:id="w11354" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11355" lemma="hic" pos="DIMOS">hoc</cc:w>
-              <cc:w xml:id="w11356" lemma="Vulcanus" pos="N:nom">Vulcanus</cc:w>
+              <cc:w xml:id="w11356" lemma="Vulcanus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#uulcanus">Vulcanus</persName></cc:w>
               <cc:w xml:id="w11357" lemma="scio" pos="V:PTC:nom">sciens</cc:w>
               <cc:w xml:id="w11358" lemma="patior" pos="V:IND">patitur</cc:w>
               <cc:w xml:id="w11359" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11360" lemma="Juno" pos="N:nom">Juno</cc:w>
+              <cc:w xml:id="w11360" lemma="Juno" pos="N:nom"><persName type="deity" subtype="theonym" ref="#iuno">Iuno</persName></cc:w>
               <cc:w xml:id="w11361" lemma="concedo" pos="V:IND">concedit</cc:w>
             </cc:s> Consecrat filium Veneris, et hoc
 Vulcanus sciens patitur et Juno concedit.<cc:s n="28" parent_pid="41:2.9;2">
@@ -17051,7 +17051,7 @@ in foeminas, urbium auctores.<cc:s n="33" parent_pid="41:2.9;2">
             </cc:s> Sane Romulus et
 fratrem interfecit et alienas virgines dolo rapuit.<cc:s n="34" parent_pid="41:2.9;2">
               <cc:w xml:id="w11449" lemma="ideo" pos="ADV">Ideo</cc:w>
-              <cc:w xml:id="w11450" lemma="????" pos="????">Quirinus</cc:w>
+              <cc:w xml:id="w11450" lemma="Quirinus" pos="????"><persName type="deity" subtype="theonym" ref="#quirinus">Quirinus</persName></cc:w>
               <cc:w xml:id="w11451" lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w xml:id="w11452" lemma="quia" pos="CS">quia</cc:w>
               <cc:w xml:id="w11453" lemma="tunc" pos="ADV">tunc</cc:w>
@@ -17185,7 +17185,7 @@ humanissimo Alcinoo unum amplius deum vobis contulisse.<cc:s/>
               <cc:w xml:id="w11550" lemma="auctor" pos="N:acc">auctores</cc:w>
               <cc:w xml:id="w11551" lemma="vester" pos="POSS">vestros</cc:w>
               <cc:w xml:id="w11552" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w11553" lemma="????" pos="????">Larentina</cc:w>
+              <cc:w xml:id="w11553" lemma="Larentina" pos="????"><persName type="deity" subtype="theonym" ref="#larentina">Larentina</persName></cc:w>
               <cc:w xml:id="w11554" lemma="palam" pos="ADV">palam</cc:w>
               <cc:w xml:id="w11555" lemma="facio" pos="V:INF">facere</cc:w>
             </cc:s> Non puduit auctores vestros
@@ -17205,13 +17205,13 @@ de Larentina palam facere.<cc:s n="3" parent_pid="41:2.10;2">
               <cc:w xml:id="w11568" lemma="scortum" pos="N:nom">scortum</cc:w>
               <cc:w xml:id="w11569" lemma="sive" pos="CC">sive</cc:w>
               <cc:w xml:id="w11570" lemma="dum" pos="CS">dum</cc:w>
-              <cc:w xml:id="w11571" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w11571" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w11572" lemma="amicus" pos="ADJ">amica</cc:w>
               <cc:w xml:id="w11573" lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w xml:id="w11574" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11575" lemma="jam" pos="ADV">jam</cc:w>
               <cc:w xml:id="w11576" lemma="mortuus" pos="ADJ">mortui</cc:w>
-              <cc:w xml:id="w11577" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w11577" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w11578" lemma="is" pos="DET">id</cc:w>
               <cc:w xml:id="w11579" lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w xml:id="w11580" lemma="jam" pos="ADV">jam</cc:w>
@@ -17239,7 +17239,7 @@ mortui Herculis, id est, jam dei.<cc:s n="4" parent_pid="41:2.10;2">
               <cc:w xml:id="w11598" lemma="repraesento" pos="V:SUB">repraesentaret</cc:w>
               <cc:w xml:id="w11599" lemma="unus" pos="ADJ:NUM">una</cc:w>
               <cc:w xml:id="w11600" lemma="manus" pos="N:abl">manu</cc:w>
-              <cc:w xml:id="w11601" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w11601" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w11602" lemma="nomen" pos="N:abl">nomine</cc:w>
               <cc:w xml:id="w11603" lemma="alius" pos="PRON">alia</cc:w>
               <cc:w xml:id="w11604" lemma="ex" pos="PREP">ex</cc:w>
@@ -17255,17 +17255,17 @@ mortui Herculis, id est, jam dei.<cc:s n="4" parent_pid="41:2.10;2">
               <cc:w xml:id="w11614" lemma="????" pos="????">scortulum</cc:w>
               <cc:w xml:id="w11615" lemma="ex" pos="PREP">ex</cc:w>
               <cc:w xml:id="w11616" lemma="stipes" pos="N:abl">stipitibus</cc:w>
-              <cc:w xml:id="w11617" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w11617" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w11618" lemma="sumo" pos="V:SUB">sumeret</cc:w>
               <cc:w xml:id="w11619" lemma="si" pos="CS">si</cc:w>
               <cc:w xml:id="w11620" lemma="vero|verus" pos="ADV">vero</cc:w>
-              <cc:w xml:id="w11621" lemma="Hercules" pos="N:nom">Hercules</cc:w>
+              <cc:w xml:id="w11621" lemma="Hercules" pos="N:nom"><persName type="deity" subtype="theonym" ref="#hercules">Hercules</persName></cc:w>
               <cc:w xml:id="w11622" lemma="is" pos="DET">id</cc:w>
               <cc:w xml:id="w11623" lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w xml:id="w11624" lemma="manus" pos="N:nom">manus</cc:w>
               <cc:w xml:id="w11625" lemma="alter" pos="ADJ">altera</cc:w>
               <cc:w xml:id="w11626" lemma="idem" pos="DET">eadem</cc:w>
-              <cc:w xml:id="w11627" lemma="Hercules" pos="N:abl">Herculi</cc:w>
+              <cc:w xml:id="w11627" lemma="Hercules" pos="N:abl"><persName type="deity" subtype="theonym" ref="#hercules">Herculi</persName></cc:w>
               <cc:w xml:id="w11628" lemma="exhibeo" pos="V:SUB">exhiberet</cc:w>
             </cc:s> Nam ferunt, aedituum
 ejus solum forte in aede calculis ludentem ut sibi collusorem,
@@ -17277,7 +17277,7 @@ Herculis sumeret; si vero Hercules, id est manus
 altera, eadem Herculi exhiberet.<cc:s n="5" parent_pid="41:2.10;2">
               <cc:w xml:id="w11629" lemma="vinco" pos="V:IND">Vicit</cc:w>
               <cc:w xml:id="w11630" lemma="manus" pos="N:acc">manus</cc:w>
-              <cc:w xml:id="w11631" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w11631" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w11632" lemma="quoque" pos="ADV">quoque</cc:w>
               <cc:w xml:id="w11633" lemma="possum" pos="V:IND">potuit</cc:w>
               <cc:w xml:id="w11634" lemma="duodecim" pos="ADJ:NUM">duodecim</cc:w>
@@ -17288,18 +17288,18 @@ altera, eadem Herculi exhiberet.<cc:s n="5" parent_pid="41:2.10;2">
 (quoque potuit duodecim titulis ejus adscribi).<cc:s n="6" parent_pid="41:2.10;2">
               <cc:w xml:id="w11638" lemma="????" pos="????">Aeditus</cc:w>
               <cc:w xml:id="w11639" lemma="coena" pos="N:acc">coenam</cc:w>
-              <cc:w xml:id="w11640" lemma="Hercules" pos="N:abl">Herculi</cc:w>
+              <cc:w xml:id="w11640" lemma="Hercules" pos="N:abl"><persName type="deity" subtype="theonym" ref="#hercules">Herculi</persName></cc:w>
               <cc:w xml:id="w11641" lemma="dependeo|dependo" pos="V:IND">dependit</cc:w>
               <cc:w xml:id="w11642" lemma="scortum" pos="N:nom">scortum</cc:w>
-              <cc:w xml:id="w11643" lemma="????" pos="????">Larentinam</cc:w>
+              <cc:w xml:id="w11643" lemma="Larentina" pos="????"><persName type="deity" subtype="theonym" ref="#larentina">Larentinam</persName></cc:w>
               <cc:w xml:id="w11644" lemma="conduco" pos="V:IND">conducit</cc:w>
               <cc:w xml:id="w11645" lemma="coeno" pos="V:IND">coenat</cc:w>
               <cc:w xml:id="w11646" lemma="ignis" pos="N:nom">ignis</cc:w>
               <cc:w xml:id="w11647" lemma="qui" pos="REL">qui</cc:w>
-              <cc:w xml:id="w11648" lemma="sol" pos="N:nom">Sol</cc:w>
+              <cc:w xml:id="w11648" lemma="sol" pos="N:nom"><persName type="deity" subtype="theonym" ref="#sol">Sol</persName></cc:w>
               <cc:w xml:id="w11649" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11650" lemma="ipse" pos="DET">ipsius</cc:w>
-              <cc:w xml:id="w11651" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w11651" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w11652" lemma="????" pos="????">co</cc:w>
             </cc:s>
 <pb n="0600A"/>
@@ -17310,7 +17310,7 @@ co .<cc:s n="7" parent_pid="41:2.10;2">
               <cc:w xml:id="w11654" lemma="ara|aron|arum" pos="N:nom">ara</cc:w>
               <cc:w xml:id="w11655" lemma="consumo" pos="V:IND">consumpsit</cc:w>
             </cc:s> . . . . . . nia ara consumpsit.<cc:s n="8" parent_pid="41:2.10;2">
-              <cc:w xml:id="w11656" lemma="????" pos="????">Larentina</cc:w>
+              <cc:w xml:id="w11656" lemma="Larentina" pos="????"><persName type="deity" subtype="theonym" ref="#larentina">Larentina</persName></cc:w>
               <cc:w xml:id="w11657" lemma="in" pos="PREP">in</cc:w>
               <cc:w xml:id="w11658" lemma="aedes|aedus" pos="N:abl">aede</cc:w>
               <cc:w xml:id="w11659" lemma="solus" pos="ADJ">sola</cc:w>
@@ -17323,7 +17323,7 @@ sola dormit .<cc:s n="9" parent_pid="41:2.10;2">
               <cc:w xml:id="w11664" lemma="????" pos="????">jactitat</cc:w>
               <cc:w xml:id="w11665" lemma="se" pos="PRON">se</cc:w>
               <cc:w xml:id="w11666" lemma="somnium" pos="N:abl">somniis</cc:w>
-              <cc:w xml:id="w11667" lemma="Hercules" pos="N:abl">Herculi</cc:w>
+              <cc:w xml:id="w11667" lemma="Hercules" pos="N:abl"><persName type="deity" subtype="theonym" ref="#hercules">Herculi</persName></cc:w>
               <cc:w xml:id="w11668" lemma="fungor" pos="V:PTC:acc">functam</cc:w>
               <cc:w xml:id="w11669" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11670" lemma="possum" pos="V:IND">potuit</cc:w>
@@ -17346,7 +17346,7 @@ somnio pati.<cc:s n="10" parent_pid="41:2.10;2">
               <cc:w xml:id="w11684" lemma="tres" pos="ADJ:NUM">tertius</cc:w>
               <cc:w xml:id="w11685" lemma="qui" pos="REL">quod</cc:w>
               <cc:w xml:id="w11686" lemma="aio" pos="V:IND">aiunt</cc:w>
-              <cc:w xml:id="w11687" lemma="Hercules" pos="N:acc">Hercules</cc:w>
+              <cc:w xml:id="w11687" lemma="Hercules" pos="N:acc"><persName type="deity" subtype="theonym" ref="#hercules">Hercules</persName></cc:w>
               <cc:w xml:id="w11688" lemma="concupisco" pos="V:IND">concupiscit</cc:w>
               <cc:w xml:id="w11689" lemma="ad" pos="PREP">ad</cc:w>
               <cc:w xml:id="w11690" lemma="se" pos="PRON">se</cc:w>
@@ -17359,7 +17359,7 @@ ad se .<cc:s n="11" parent_pid="41:2.10;2">
               <cc:w xml:id="w11693" lemma="-" pos="V:PTC:nom">dictum</cc:w>
               <cc:w xml:id="w11694" lemma="se" pos="PRON">sibi</cc:w>
               <cc:w xml:id="w11695" lemma="ab" pos="PREP">ab</cc:w>
-              <cc:w xml:id="w11696" lemma="Hercules" pos="N:abl">Hercule</cc:w>
+              <cc:w xml:id="w11696" lemma="Hercules" pos="N:abl"><persName type="deity" subtype="theonym" ref="#hercules">Hercule</persName></cc:w>
               <cc:w xml:id="w11697" lemma="utique" pos="ADV">utique</cc:w>
             </cc:s> . . . . . . . . . . . . id dictum sibi
 ab Hercule, utique .<cc:s n="13" parent_pid="41:2.10;2">
@@ -17379,7 +17379,7 @@ licui .<cc:s n="14" parent_pid="41:2.10;2">
             </cc:s> . . . . . . . . . . . . . . . . . . . . dem quoque scribit; mox
 illa prop .<cc:s n="15" parent_pid="41:2.10;2">
               <cc:w xml:id="w11709" lemma="per" pos="PREP">per</cc:w>
-              <cc:w xml:id="w11710" lemma="Hercules" pos="N:acc">Herculem</cc:w>
+              <cc:w xml:id="w11710" lemma="Hercules" pos="N:acc"><persName type="deity" subtype="theonym" ref="#hercules">Herculem</persName></cc:w>
               <cc:w xml:id="w11711" lemma="sum" pos="ESSE:IND">fuerat</cc:w>
               <cc:w xml:id="w11712" lemma="insequor" pos="V:PTC:nom">insecuta</cc:w>
               <cc:w xml:id="w11713" lemma="ager" pos="N:acc">agrum</cc:w>
@@ -17407,7 +17407,7 @@ numina digni .<cc:s n="18" parent_pid="41:2.10;2">
               <cc:w xml:id="w11729" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w11730" lemma="tot" pos="ADJ:NUM">tot</cc:w>
               <cc:w xml:id="w11731" lemma="uxor" pos="N:abl">uxoribus</cc:w>
-              <cc:w xml:id="w11732" lemma="Hercules" pos="N:abl">Herculi</cc:w>
+              <cc:w xml:id="w11732" lemma="Hercules" pos="N:abl"><persName type="deity" subtype="theonym" ref="#hercules">Herculi</persName></cc:w>
               <cc:w xml:id="w11733" lemma="carus" pos="ADJ">cara</cc:w>
               <cc:w xml:id="w11734" lemma="solus" pos="ADJ">sola</cc:w>
               <cc:w xml:id="w11735" lemma="enim" pos="ADV">enim</cc:w>
@@ -17415,7 +17415,7 @@ numina digni .<cc:s n="18" parent_pid="41:2.10;2">
             </cc:s> . . . . . . . . . . sola de tot uxoribus
 Herculi cara, sola enim dives .<cc:s n="19" parent_pid="41:2.10;2">
               <cc:w xml:id="w11737" lemma="????" pos="????">or</cc:w>
-              <cc:w xml:id="w11738" lemma="Ceres" pos="N:abl">Cerere</cc:w>
+              <cc:w xml:id="w11738" lemma="Ceres" pos="N:abl"><persName type="deity" subtype="theonym" ref="#ceres">Cerere</persName></cc:w>
               <cc:w xml:id="w11739" lemma="qui" pos="REL">quae</cc:w>
               <cc:w xml:id="w11740" lemma="morior" pos="V:PTC">mortuo</cc:w>
               <cc:w xml:id="w11741" lemma="placeo" pos="V:IND">placuit</cc:w>
@@ -17436,13 +17436,13 @@ mortuo placuit.<cc:s n="20" parent_pid="41:2.10;2">
 deus affirmari potuit?<cc:s n="22" parent_pid="41:2.10;2">
               <cc:w xml:id="w11751" lemma="quis" pos="PRON">Quis</cc:w>
               <cc:w xml:id="w11752" lemma="denique" pos="ADV">denique</cc:w>
-              <cc:w xml:id="w11753" lemma="????" pos="????">Antinoo</cc:w>
+              <cc:w xml:id="w11753" lemma="Antinous" pos="????"><persName type="deity" subtype="theonym" ref="#antinous">Antinoo</persName></cc:w>
               <cc:w xml:id="w11754" lemma="controversia" pos="N:acc">controversiam</cc:w>
               <cc:w xml:id="w11755" lemma="divinitas" pos="N:gen">divinitatis</cc:w>
               <cc:w xml:id="w11756" lemma="agito" pos="V:IND">agitavit</cc:w>
               <cc:w xml:id="w11757" lemma="qui" pos="REL">quod</cc:w>
               <cc:w xml:id="w11758" lemma="decorus" pos="ADJ:COM">decorior</cc:w>
-              <cc:w xml:id="w11759" lemma="Ganymedes" pos="N:nom">Ganymedes</cc:w>
+              <cc:w xml:id="w11759" lemma="Ganymedes" pos="N:nom"><persName type="deity" subtype="theonym" ref="#ganymedes">Ganymedes</persName></cc:w>
               <cc:w xml:id="w11760" lemma="aut" pos="CC">aut</cc:w>
               <cc:w xml:id="w11761" lemma="carus" pos="ADJ:COM">carior</cc:w>
               <cc:w xml:id="w11762" lemma="suus" pos="POSS">suo</cc:w>
@@ -17532,7 +17532,7 @@ regibus vestris.
               <cc:w xml:id="w11832" lemma="concubitalis" pos="ADJ:abl">concubitalibus</cc:w>
               <cc:w xml:id="w11833" lemma="praesum" pos="V:SUB">praesit</cc:w>
               <cc:w xml:id="w11834" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11835" lemma="????" pos="????">Fluviona</cc:w>
+              <cc:w xml:id="w11835" lemma="Fluviona" pos="????"><persName type="deity" subtype="theonym" ref="#fluuiona">Fluuiona</persName></cc:w>
               <cc:w xml:id="w11836" lemma="qui" pos="REL">quae</cc:w>
               <cc:w xml:id="w11837" lemma="infans" pos="N:acc">infantem</cc:w>
               <cc:w xml:id="w11838" lemma="in" pos="PREP">in</cc:w>
@@ -17548,9 +17548,9 @@ consationibus concubitalibus praesit, et Fluviona,
 <pb n="0600C"/>
 quae infantem in utero .<cc:s n="2" parent_pid="41:2.10;3">
               <cc:w xml:id="w11840" lemma="hinc" pos="ADV">hinc</cc:w>
-              <cc:w xml:id="w11841" lemma="????" pos="????">Vitumnus</cc:w>
+              <cc:w xml:id="w11841" lemma="Vitumnus" pos="????"><persName type="deity" subtype="theonym" ref="#uitumnus">Vitumnus</persName></cc:w>
               <cc:w xml:id="w11842" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11843" lemma="????" pos="????">Sentinus</cc:w>
+              <cc:w xml:id="w11843" lemma="Sentinus" pos="????"><persName type="deity" subtype="theonym" ref="#sentinus">Sentinus</persName></cc:w>
               <cc:w xml:id="w11844" lemma="per" pos="PREP">per</cc:w>
               <cc:w xml:id="w11845" lemma="qui" pos="REL">quem</cc:w>
               <cc:w xml:id="w11846" lemma="????" pos="????">viviscat</cc:w>
@@ -17560,7 +17560,7 @@ quae infantem in utero .<cc:s n="2" parent_pid="41:2.10;3">
             </cc:s> . . . . . . hinc Vitumnus, et Sentinus,
 per quem viviscat infans et sentiat .<cc:s n="3" parent_pid="41:2.10;3">
               <cc:w xml:id="w11850" lemma="dehinc" pos="ADV">dehinc</cc:w>
-              <cc:w xml:id="w11851" lemma="????" pos="????">Diespiter</cc:w>
+              <cc:w xml:id="w11851" lemma="Diespiter" pos="????"><persName type="deity" subtype="theonym" ref="#diespiter">Diespiter</persName></cc:w>
               <cc:w xml:id="w11852" lemma="qui" pos="REL">qui</cc:w>
               <cc:w xml:id="w11853" lemma="puer|puera" pos="N:acc">puerum</cc:w>
               <cc:w xml:id="w11854" lemma="perduco" pos="V:SUB">perducat</cc:w>
@@ -17573,7 +17573,7 @@ Diespiter, qui puerum perducat ad partum.<cc:s n="4" parent_pid="41:2.10;3">
             </cc:s> Cum
 prin .<cc:s n="5" parent_pid="41:2.10;3">
               <cc:w xml:id="w11859" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11860" lemma="????" pos="????">Candelifera</cc:w>
+              <cc:w xml:id="w11860" lemma="Candelifera" pos="????"><persName type="deity" subtype="theonym" ref="#candelifera">Candelifera</persName></cc:w>
               <cc:w xml:id="w11861" lemma="quoniam" pos="CS">quoniam</cc:w>
               <cc:w xml:id="w11862" lemma="ad" pos="PREP">ad</cc:w>
               <cc:w xml:id="w11863" lemma="candela" pos="N:gen">candelae</cc:w>
@@ -17617,7 +17617,7 @@ et ab effatu Farmus, et aliis a lo.<cc:s n="10" parent_pid="41:2.10;3">
               <cc:w xml:id="w11891" lemma="????" pos="????">Albana</cc:w>
               <cc:w xml:id="w11892" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11893" lemma="unus" pos="ADJ:NUM">una</cc:w>
-              <cc:w xml:id="w11894" lemma="????" pos="????">Rucinia</cc:w>
+              <cc:w xml:id="w11894" lemma="rucinia" pos="????"><persName type="deity" subtype="theonym" ref="#rucinia">Rucinia</persName></cc:w>
             </cc:s> . . . . . . . . .
 rix et Albana, et una Rucinia.<cc:s n="12" parent_pid="41:2.10;3">
               <cc:w xml:id="w11895" lemma="mirus" pos="ADJ">Mirum</cc:w>
@@ -17633,9 +17633,9 @@ esse provisos.<cc:s n="14" parent_pid="41:2.10;3">
               <cc:w xml:id="w11902" lemma="cibus" pos="N:gen">cibi</cc:w>
               <cc:w xml:id="w11903" lemma="sum" pos="ESSE:IND">sum</cc:w>
             </cc:s> Exinde et primi cibi sum .<cc:s n="15" parent_pid="41:2.10;3">
-              <cc:w xml:id="w11904" lemma="????" pos="????">Potina</cc:w>
+              <cc:w xml:id="w11904" lemma="potina" pos="????"><persName type="deity" subtype="theonym" ref="#potina">Potina</persName></cc:w>
               <cc:w xml:id="w11905" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11906" lemma="????" pos="????">Eluda</cc:w>
+              <cc:w xml:id="w11906" lemma="eluda" pos="????"><persName type="deity" subtype="theonym" ref="#eluda">Eluda</persName></cc:w>
               <cc:w xml:id="w11907" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11908" lemma="statuo" pos="V:GER">statuendi</cc:w>
               <cc:w xml:id="w11909" lemma="infans" pos="N:acc">infantis</cc:w>
@@ -17643,7 +17643,7 @@ esse provisos.<cc:s n="14" parent_pid="41:2.10;3">
             </cc:s> . . . . . . . . . . .
 Potina et Eluda, et statuendi infantis sta .<cc:s n="16" parent_pid="41:2.10;3">
               <cc:w xml:id="w11911" lemma="do" pos="V:IND">do</cc:w>
-              <cc:w xml:id="w11912" lemma="????" pos="????">Abeona</cc:w>
+              <cc:w xml:id="w11912" lemma="Abeona" pos="????"><persName type="deity" subtype="theonym" ref="#abeona">Abeona</persName></cc:w>
               <cc:w xml:id="w11913" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11914" lemma="????" pos="????">Domiducam</cc:w>
               <cc:w xml:id="w11915" lemma="et" pos="CC">et</cc:w>
@@ -17658,26 +17658,26 @@ Abeona, et Domiducam, et habent Edeam .<cc:s n="17" parent_pid="41:2.10;3">
 malam.<cc:s n="18" parent_pid="41:2.10;3">
               <cc:w xml:id="w11921" lemma="item" pos="ADV">Item</cc:w>
               <cc:w xml:id="w11922" lemma="voluntas" pos="N:gen">voluntatis</cc:w>
-              <cc:w xml:id="w11923" lemma="????" pos="????">Volumnum</cc:w>
-              <cc:w xml:id="w11924" lemma="????" pos="????">Voletam</cc:w>
+              <cc:w xml:id="w11923" lemma="Volumnus" pos="????"><persName type="deity" subtype="theonym" ref="#uolumnus">Volumnum</persName></cc:w>
+              <cc:w xml:id="w11924" lemma="Voletam" pos="????"><persName type="deity" subtype="theonym" ref="#uoletam">Voletam</persName></cc:w>
             </cc:s> Item voluntatis, Volumnum, Voletam .<cc:s n="19" parent_pid="41:2.10;3">
-              <cc:w xml:id="w11925" lemma="????" pos="????">Paventinam</cc:w>
-              <cc:w xml:id="w11926" lemma="pavor" pos="N:gen">Pavoris</cc:w>
-              <cc:w xml:id="w11927" lemma="Spes" pos="N:gen">Spei</cc:w>
-              <cc:w xml:id="w11928" lemma="????" pos="????">Venilliam</cc:w>
+              <cc:w xml:id="w11925" lemma="pauentia" pos="????"><persName type="deity" subtype="theonym" ref="#pauentia">Pauentinam</persName></cc:w>
+              <cc:w xml:id="w11926" lemma="pavor" pos="N:gen"><persName type="deity" subtype="theonym" ref="#pauor">Pauoris</persName></cc:w>
+              <cc:w xml:id="w11927" lemma="Spes" pos="N:gen"><persName type="deity" subtype="theonym" ref="#spes">Spei</persName></cc:w>
+              <cc:w xml:id="w11928" lemma="uenilia" pos="????"><persName type="deity" subtype="theonym" ref="#uenilia">Veniliam</persName></cc:w>
               <cc:w xml:id="w11929" lemma="voluptas" pos="N:gen">voluptatis</cc:w>
-              <cc:w xml:id="w11930" lemma="????" pos="????">Volupiam</cc:w>
+              <cc:w xml:id="w11930" lemma="uolupia" pos="????"><persName type="deity" subtype="theonym" ref="#uolupia">Volupiam</persName></cc:w>
             </cc:s> . . . . . . . .
 Paventinam, Pavoris, Spei, Venilliam; voluptatis, Volupiam .<cc:s n="20" parent_pid="41:2.10;3">
               <cc:w xml:id="w11931" lemma="????" pos="????">ntiae</cc:w>
-              <cc:w xml:id="w11932" lemma="????" pos="????">Praestitiam</cc:w>
+              <cc:w xml:id="w11932" lemma="praestitia" pos="????"><persName type="deity" subtype="theonym" ref="#praestitia">Praestitiam</persName></cc:w>
               <cc:w xml:id="w11933" lemma="aeque" pos="ADV">aeque</cc:w>
               <cc:w xml:id="w11934" lemma="ab" pos="PREP">ab</cc:w>
               <cc:w xml:id="w11935" lemma="actus" pos="N:abl">actu</cc:w>
-              <cc:w xml:id="w11936" lemma="????" pos="????">Peragenorem</cc:w>
+              <cc:w xml:id="w11936" lemma="peragenor" pos="????"><persName type="deity" subtype="theonym" ref="#peragenor">Peragenorem</persName></cc:w>
               <cc:w xml:id="w11937" lemma="a" pos="PREP">a</cc:w>
               <cc:w xml:id="w11938" lemma="consilium" pos="N:abl">consiliis</cc:w>
-              <cc:w xml:id="w11939" lemma="Consus" pos="N:acc">Consum</cc:w>
+              <cc:w xml:id="w11939" lemma="Consus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#consus">Consum</persName></cc:w>
               <cc:w xml:id="w11940" lemma="juventa" pos="N:acc">juventam</cc:w>
               <cc:w xml:id="w11941" lemma="????" pos="????">novorum</cc:w>
               <cc:w xml:id="w11942" lemma="togatus" pos="ADJ">togatorum</cc:w>
@@ -17695,7 +17695,7 @@ virorum jam, fortuna barbata .<cc:s n="21" parent_pid="41:2.10;3">
               <cc:w xml:id="w11948" lemma="dissero" pos="V:IND">disseram</cc:w>
             </cc:s> . . . . . . nuptialibus
 disseram.<cc:s n="22" parent_pid="41:2.10;3">
-              <cc:w xml:id="w11949" lemma="affero" pos="V:GED">Afferenda</cc:w>
+              <cc:w xml:id="w11949" lemma="affero" pos="V:GED"><persName type="deity" subtype="theonym" ref="#afferenda">Afferenda</persName></cc:w>
               <cc:w xml:id="w11950" lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w xml:id="w11951" lemma="ab" pos="PREP">ab</cc:w>
               <cc:w xml:id="w11952" lemma="affero" pos="V:GED">afferendis</cc:w>
@@ -17705,16 +17705,16 @@ disseram.<cc:s n="22" parent_pid="41:2.10;3">
 ordinata .<cc:s n="23" parent_pid="41:2.10;3">
               <cc:w xml:id="w11955" lemma="do" pos="V:IND">dor</cc:w>
               <cc:w xml:id="w11956" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11957" lemma="????" pos="????">Mutunus</cc:w>
+              <cc:w xml:id="w11957" lemma="mutunus" pos="????"><persName type="deity" subtype="theonym" ref="#mutunus">Mutunus</persName></cc:w>
               <cc:w xml:id="w11958" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11959" lemma="????" pos="????">Tutunus</cc:w>
+              <cc:w xml:id="w11959" lemma="tutunus" pos="????"><persName type="deity" subtype="theonym" ref="#tutunus">Tutunus</persName></cc:w>
               <cc:w xml:id="w11960" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w11961" lemma="dea" pos="N:abl">dea</cc:w>
               <cc:w xml:id="w11962" lemma="????" pos="????">pertunda</cc:w>
               <cc:w xml:id="w11963" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11964" lemma="????" pos="????">Subigus</cc:w>
+              <cc:w xml:id="w11964" lemma="subigus" pos="????"><persName type="deity" subtype="theonym" ref="#subigus">Subigus</persName></cc:w>
               <cc:w xml:id="w11965" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w11966" lemma="????" pos="????">Prema</cc:w>
+              <cc:w xml:id="w11966" lemma="prema" pos="????"><persName type="deity" subtype="theonym" ref="#prema">Prema</persName></cc:w>
             </cc:s> . . . . . . dor, et Mutunus et Tutunus, et
 dea pertunda, et Subigus, et Prema .<cc:s n="24" parent_pid="41:2.10;3">
               <cc:w xml:id="w11967" lemma="parco" pos="V:IMP">parcite</cc:w>
@@ -17895,7 +17895,7 @@ Origo enim totius posteritatis.<cc:s n="16" parent_pid="41:2.11;2">
               <cc:w xml:id="w12098" lemma="origo" pos="N:nom">origo</cc:w>
               <cc:w xml:id="w12099" lemma="Deus" pos="N:gen">deorum</cc:w>
               <cc:w xml:id="w12100" lemma="vester" pos="POSS">vestrorum</cc:w>
-              <cc:w xml:id="w12101" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w12101" lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w12102" lemma="ut" pos="CS">ut</cc:w>
               <cc:w xml:id="w12103" lemma="opinor" pos="V:IND">opinor</cc:w>
               <cc:w xml:id="w12104" lemma="signo" pos="V:IND">signatur</cc:w>
@@ -17907,10 +17907,10 @@ vestrorum Saturno, ut opinor, signatur.<cc:s n="17" parent_pid="41:2.11;2">
               <cc:w xml:id="w12108" lemma="????" pos="????">Varro</cc:w>
               <cc:w xml:id="w12109" lemma="????" pos="????">antiquissimos</cc:w>
               <cc:w xml:id="w12110" lemma="Deus" pos="N:acc">deos</cc:w>
-              <cc:w xml:id="w12111" lemma="Jovis|Jupiter" pos="N:acc">Jovem</cc:w>
-              <cc:w xml:id="w12112" lemma="Juno" pos="N:acc">Junonem</cc:w>
+              <cc:w xml:id="w12111" lemma="Jovis|Jupiter" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouem</persName></cc:w>
+              <cc:w xml:id="w12112" lemma="Juno" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuno">Iunorem</persName></cc:w>
               <cc:w xml:id="w12113" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12114" lemma="Minerva" pos="N:acc">Minervam</cc:w>
+              <cc:w xml:id="w12114" lemma="Minerva" pos="N:acc"><persName type="deity" subtype="theonym" ref="#minerua">Mineruam</persName></cc:w>
               <cc:w xml:id="w12115" lemma="refero" pos="V:IND">refert</cc:w>
               <cc:w xml:id="w12116" lemma="nos" pos="PRON">nobis</cc:w>
               <cc:w xml:id="w12117" lemma="excido" pos="V:INF">excidisse</cc:w>
@@ -17920,17 +17920,17 @@ vestrorum Saturno, ut opinor, signatur.<cc:s n="17" parent_pid="41:2.11;2">
               <cc:w xml:id="w12121" lemma="filia|filius" pos="N:abl">filiis</cc:w>
               <cc:w xml:id="w12122" lemma="????" pos="????">antiquiorem</cc:w>
               <cc:w xml:id="w12123" lemma="tam" pos="ADV">tam</cc:w>
-              <cc:w xml:id="w12124" lemma="????" pos="????">Saturnum</cc:w>
-              <cc:w xml:id="w12125" lemma="Jovis|Jupiter" pos="N:abl">Jove</cc:w>
+              <cc:w xml:id="w12124" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnum</persName></cc:w>
+              <cc:w xml:id="w12125" lemma="Jovis|Jupiter" pos="N:abl"><persName type="deity" subtype="theonym" ref="#iuppiter">Ioue</persName></cc:w>
               <cc:w xml:id="w12126" lemma="qui" pos="REL">quam</cc:w>
-              <cc:w xml:id="w12127" lemma="coelum|coelus" pos="N:nom">Coelum</cc:w>
-              <cc:w xml:id="w12128" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w12127" lemma="coelum|coelus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
+              <cc:w xml:id="w12128" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Satruno</persName></cc:w>
               <cc:w xml:id="w12129" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12130" lemma="coelum|coelus" pos="N:abl">Coelo</cc:w>
+              <cc:w xml:id="w12130" lemma="coelum|coelus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#coelum">Coelo</persName></cc:w>
               <cc:w xml:id="w12131" lemma="enim" pos="ADV">enim</cc:w>
               <cc:w xml:id="w12132" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12133" lemma="terra" pos="N:nom">Terra</cc:w>
-              <cc:w xml:id="w12134" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12133" lemma="terra" pos="N:nom"><persName type="deity" subtype="theonym" ref="#terra">Terra</persName></cc:w>
+              <cc:w xml:id="w12134" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
             </cc:s> Neque enim
 si Varro antiquissimos deos Jovem, Junonem et Minervam
 refert, nobis excidisse debet, omnem patrem
@@ -17938,9 +17938,9 @@ filiis antiquiorem, tam Saturnum Jove, quam Coelum
 Saturno; de Coelo enim et Terra Saturnus.<cc:s n="18" parent_pid="41:2.11;2">
               <cc:w xml:id="w12135" lemma="et" pos="CC">Et</cc:w>
               <cc:w xml:id="w12136" lemma="tamen" pos="ADV">tamen</cc:w>
-              <cc:w xml:id="w12137" lemma="coelum|coelus" pos="N:gen">Coeli</cc:w>
+              <cc:w xml:id="w12137" lemma="coelum|coelus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#coelum">Coeli</persName></cc:w>
               <cc:w xml:id="w12138" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12139" lemma="terra" pos="N:gen">Terrae</cc:w>
+              <cc:w xml:id="w12139" lemma="terra" pos="N:gen"><persName type="deity" subtype="theonym" ref="#terra">Terrae</persName></cc:w>
               <cc:w xml:id="w12140" lemma="origo" pos="N:acc">originem</cc:w>
               <cc:w xml:id="w12141" lemma="omitto" pos="V:IND">omitto</cc:w>
             </cc:s> Et tamen
@@ -17972,7 +17972,7 @@ aevo crescendum illis fuit ad tantam proceritatem.<cc:s n="21" parent_pid="41:2.
               <cc:w xml:id="w12162" lemma="simul" pos="ADV">simul</cc:w>
               <cc:w xml:id="w12163" lemma="coepio" pos="V:IND">coepit</cc:w>
               <cc:w xml:id="w12164" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12165" lemma="coelum|coelus" pos="N:abl">Coelo</cc:w>
+              <cc:w xml:id="w12165" lemma="coelum|coelus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#coelum">Coelo</persName></cc:w>
               <cc:w xml:id="w12166" lemma="vox" pos="N:nom">vox</cc:w>
               <cc:w xml:id="w12167" lemma="insolesco" pos="V:INF">insolescere</cc:w>
               <cc:w xml:id="w12168" lemma="et" pos="CC">et</cc:w>
@@ -17989,12 +17989,12 @@ Denique simul coepit et Coelo vox insolescere et ubera
 terrae lapilliscere, faciunt nuptias inter se.<cc:s n="22" parent_pid="41:2.11;2">
               <cc:w xml:id="w12176" lemma="credo" pos="V:IND">Credo</cc:w>
               <cc:w xml:id="w12177" lemma="aut" pos="CC">aut</cc:w>
-              <cc:w xml:id="w12178" lemma="coelum|coelus" pos="N:acc">Coelum</cc:w>
+              <cc:w xml:id="w12178" lemma="coelum|coelus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
               <cc:w xml:id="w12179" lemma="descendo" pos="V:IND">descendit</cc:w>
               <cc:w xml:id="w12180" lemma="ad" pos="PREP">ad</cc:w>
               <cc:w xml:id="w12181" lemma="sponsa" pos="N:acc">sponsam</cc:w>
               <cc:w xml:id="w12182" lemma="aut" pos="CC">aut</cc:w>
-              <cc:w xml:id="w12183" lemma="terra" pos="N:nom">Terra</cc:w>
+              <cc:w xml:id="w12183" lemma="terra" pos="N:nom"><persName type="deity" subtype="theonym" ref="#terra">Terra</persName></cc:w>
               <cc:w xml:id="w12184" lemma="ascendo" pos="V:IND">ascendit</cc:w>
               <cc:w xml:id="w12185" lemma="ad" pos="PREP">ad</cc:w>
               <cc:w xml:id="w12186" lemma="sponsa|sponsum|sponsus" pos="N:acc">sponsum</cc:w>
@@ -18003,15 +18003,15 @@ aut Coelum descendit ad sponsam, aut Terra ascendit
 ad sponsum!<cc:s n="23" parent_pid="41:2.11;2">
               <cc:w xml:id="w12187" lemma="concipio" pos="V:IND">Concepit</cc:w>
               <cc:w xml:id="w12188" lemma="tamen" pos="ADV">tamen</cc:w>
-              <cc:w xml:id="w12189" lemma="terra" pos="N:nom">Terra</cc:w>
+              <cc:w xml:id="w12189" lemma="terra" pos="N:nom"><persName type="deity" subtype="theonym" ref="#terra">Terra</persName></cc:w>
               <cc:w xml:id="w12190" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12191" lemma="coelum|coelus" pos="N:abl">Coelo</cc:w>
+              <cc:w xml:id="w12191" lemma="coelum|coelus" pos="N:abl"><persName type="deity" subtype="theonym" ref="#coelum">Coelo</persName></cc:w>
               <cc:w xml:id="w12192" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w12193" lemma="pario" pos="V:IND">peperit</cc:w>
               <cc:w xml:id="w12194" lemma="ille" pos="DIMOS">illa</cc:w>
               <cc:w xml:id="w12195" lemma="????" pos="????">Athos</cc:w>
               <cc:w xml:id="w12196" lemma="????" pos="????">Athos</cc:w>
-              <cc:w xml:id="w12197" lemma="????" pos="????">Saturnum</cc:w>
+              <cc:w xml:id="w12197" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnum</persName></cc:w>
               <cc:w xml:id="w12198" lemma="mirus" pos="ADJ:abl">mira</cc:w>
               <cc:w xml:id="w12199" lemma="ratio" pos="N:abl">ratione</cc:w>
             </cc:s> Concepit tamen Terra de Coelo et peperit
@@ -18026,13 +18026,13 @@ parentum similis?<cc:s n="25" parent_pid="41:2.11;2">
               <cc:w xml:id="w12205" lemma="pario" pos="V:IND">peperit</cc:w>
               <cc:w xml:id="w12206" lemma="certe" pos="ADV">certe</cc:w>
               <cc:w xml:id="w12207" lemma="ante" pos="PREP">ante</cc:w>
-              <cc:w xml:id="w12208" lemma="????" pos="????">Saturnum</cc:w>
+              <cc:w xml:id="w12208" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnum</persName></cc:w>
               <cc:w xml:id="w12209" lemma="nemo" pos="N:acc">neminem</cc:w>
               <cc:w xml:id="w12210" lemma="procreo" pos="V:IND">procreaverunt</cc:w>
               <cc:w xml:id="w12211" lemma="nisi" pos="CS">nisi</cc:w>
               <cc:w xml:id="w12212" lemma="unus" pos="ADJ:NUM">unam</cc:w>
               <cc:w xml:id="w12213" lemma="postea" pos="ADV">postea</cc:w>
-              <cc:w xml:id="w12214" lemma="ops" pos="N:acc">Opem</cc:w>
+              <cc:w xml:id="w12214" lemma="ops" pos="N:acc"><persName type="deity" subtype="theonym" ref="#ops">Opem</persName></cc:w>
               <cc:w xml:id="w12215" lemma="exinde" pos="ADV">exinde</cc:w>
               <cc:w xml:id="w12216" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w12217" lemma="suboles" pos="N:abl">subole</cc:w>
@@ -18042,15 +18042,15 @@ parentum similis?<cc:s n="25" parent_pid="41:2.11;2">
 neminem procreaverunt, nisi unam postea Opem,
 exinde de subole cessatum est.<cc:s n="26" parent_pid="41:2.11;2">
               <cc:w xml:id="w12220" lemma="nam" pos="CC">Nam</cc:w>
-              <cc:w xml:id="w12221" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12221" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w12222" lemma="quidem" pos="ADV">quidem</cc:w>
-              <cc:w xml:id="w12223" lemma="coelum|coelus" pos="N:nom">Coelum</cc:w>
+              <cc:w xml:id="w12223" lemma="coelum|coelus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
               <cc:w xml:id="w12224" lemma="castro" pos="V:IND">castravit</cc:w>
               <cc:w xml:id="w12225" lemma="dormeo|dormio" pos="V:PTC:acc">dormientem</cc:w>
             </cc:s> Nam Saturnus quidem
 Coelum castravit dormientem.<cc:s n="27" parent_pid="41:2.11;2">
               <cc:w xml:id="w12226" lemma="lego" pos="V:IND">Legimus</cc:w>
-              <cc:w xml:id="w12227" lemma="coelum|coelus" pos="N:acc">Coelum</cc:w>
+              <cc:w xml:id="w12227" lemma="coelum|coelus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
               <cc:w xml:id="w12228" lemma="genus" pos="N:abl">genere</cc:w>
               <cc:w xml:id="w12229" lemma="masculinus" pos="ADJ:abl">masculino</cc:w>
               <cc:w xml:id="w12230" lemma="caeterus" pos="ADJ">caeterum</cc:w>
@@ -18075,12 +18075,12 @@ Sed et unde castrandum?<cc:s n="29" parent_pid="41:2.11;2">
             </cc:s> . l .<cc:s n="31" parent_pid="41:2.11;2">
               <cc:w xml:id="w12244" lemma="nondum" pos="ADV">Nondum</cc:w>
               <cc:w xml:id="w12245" lemma="enim" pos="ADV">enim</cc:w>
-              <cc:w xml:id="w12246" lemma="Vulcanus" pos="N:nom">Vulcanus</cc:w>
+              <cc:w xml:id="w12246" lemma="Vulcanus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#uulcanus">Vulcanus</persName></cc:w>
               <cc:w xml:id="w12247" lemma="artifex" pos="N:nom">artifex</cc:w>
               <cc:w xml:id="w12248" lemma="ferrum" pos="N:gen">ferri</cc:w>
             </cc:s> . .
 Nondum enim Vulcanus artifex ferri.<cc:s n="32" parent_pid="41:2.11;2">
-              <cc:w xml:id="w12249" lemma="terra" pos="N:nom">Terra</cc:w>
+              <cc:w xml:id="w12249" lemma="terra" pos="N:nom"><persName type="deity" subtype="theonym" ref="#terra">terra</persName></cc:w>
               <cc:w xml:id="w12250" lemma="vero|verus" pos="ADV">vero</cc:w>
               <cc:w xml:id="w12251" lemma="orbo" pos="V:PTC:nom">orbata</cc:w>
               <cc:w xml:id="w12252" lemma="differo" pos="V:IND">distulit</cc:w>
@@ -18095,7 +18095,7 @@ distulit, etsi adhuc juvenili aetate, alii nubere.<cc:s n="33" parent_pid="41:2.
               <cc:w xml:id="w12259" lemma="sed" pos="CC">Sed</cc:w>
               <cc:w xml:id="w12260" lemma="nec" pos="CC">nec</cc:w>
               <cc:w xml:id="w12261" lemma="habeo" pos="V:IND">habebat</cc:w>
-              <cc:w xml:id="w12262" lemma="coelum|coelus" pos="N:acc">Coelum</cc:w>
+              <cc:w xml:id="w12262" lemma="coelum|coelus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
             </cc:s>
 Sed nec habebat Coelum .<cc:s n="34" parent_pid="41:2.11;2">
               <cc:w xml:id="w12263" lemma="tamen" pos="ADV">tamen</cc:w>
@@ -18112,12 +18112,12 @@ amplectitur, sed olet salsuginem .<cc:s n="35" parent_pid="41:2.11;2">
               <cc:w xml:id="w12272" lemma="assuesco" pos="V:PTC:nom">assueta</cc:w>
             </cc:s> . . . aquis assueta.<cc:s n="36" parent_pid="41:2.11;2">
               <cc:w xml:id="w12273" lemma="ita" pos="ADV">Ita</cc:w>
-              <cc:w xml:id="w12274" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12274" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w12275" lemma="unicus" pos="ADJ">unicus</cc:w>
               <cc:w xml:id="w12276" lemma="masculus" pos="ADJ">masculus</cc:w>
-              <cc:w xml:id="w12277" lemma="coelum|coelus" pos="N:gen">Coeli</cc:w>
+              <cc:w xml:id="w12277" lemma="coelum|coelus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#coelum">Coeli</persName></cc:w>
               <cc:w xml:id="w12278" lemma="atque" pos="CC">atque</cc:w>
-              <cc:w xml:id="w12279" lemma="terra" pos="N:gen">Terrae</cc:w>
+              <cc:w xml:id="w12279" lemma="terra" pos="N:gen"><persName type="deity" subtype="theonym" ref="#terra">Terrae</persName></cc:w>
             </cc:s> Ita
 <pb n="0601D"/>
 Saturnus unicus masculus Coeli atque Terrae.<cc:s n="37" parent_pid="41:2.11;2">
@@ -18169,7 +18169,7 @@ de paterna falce didicisset.<cc:s n="40" parent_pid="41:2.11;2">
               <cc:w xml:id="w12316" lemma="mox" pos="ADV">mox</cc:w>
               <cc:w xml:id="w12317" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w12318" lemma="abalieno" pos="V:PTC:abl">abalienato</cc:w>
-              <cc:w xml:id="w12319" lemma="Jovis|Jupiter" pos="N:abl">Jove</cc:w>
+              <cc:w xml:id="w12319" lemma="Jovis|Jupiter" pos="N:abl"><persName type="deity" subtype="theonym" ref="#iuppiter">Ioue</persName></cc:w>
               <cc:w xml:id="w12320" lemma="saxum" pos="N:acc">saxum</cc:w>
               <cc:w xml:id="w12321" lemma="infans" pos="N:gen">infantis</cc:w>
               <cc:w xml:id="w12322" lemma="ementior" pos="V:PTC">ementiti</cc:w>
@@ -18199,9 +18199,9 @@ in tenebris adulto oppressus regnoque privatus est.<cc:s n="42" parent_pid="41:2
               <cc:w xml:id="w12341" lemma="vos" pos="PRON">vobis</cc:w>
               <cc:w xml:id="w12342" lemma="patriarcha|patriarches" pos="N:acc">patriarcham</cc:w>
               <cc:w xml:id="w12343" lemma="Deus" pos="N:gen">deorum</cc:w>
-              <cc:w xml:id="w12344" lemma="coelum|coelus" pos="N:nom">Coelum</cc:w>
+              <cc:w xml:id="w12344" lemma="coelum|coelus" pos="N:nom"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
               <cc:w xml:id="w12345" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12346" lemma="terra" pos="N:nom">Terra</cc:w>
+              <cc:w xml:id="w12346" lemma="terra" pos="N:nom"><persName type="deity" subtype="theonym" ref="#terra">Terra</persName></cc:w>
               <cc:w xml:id="w12347" lemma="poeta" pos="N:abl">poetis</cc:w>
               <cc:w xml:id="w12348" lemma="obstetrico" pos="V:PTC:abl">obstetricantibus</cc:w>
               <cc:w xml:id="w12349" lemma="procreo" pos="V:IND">procreaverunt</cc:w>
@@ -18218,15 +18218,15 @@ poetis obstetricantibus, procreaverunt.<cc:s n="43" parent_pid="41:2.11;2">
               <cc:w xml:id="w12357" lemma="allegoricus" pos="ADJ">allegoricam</cc:w>
               <cc:w xml:id="w12358" lemma="argumentatio" pos="N:acc">argumentationem</cc:w>
               <cc:w xml:id="w12359" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12360" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w12360" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w12361" lemma="interpreto" pos="V:INF">interpretari</cc:w>
               <cc:w xml:id="w12362" lemma="tempus" pos="N:acc">tempus</cc:w>
               <cc:w xml:id="w12363" lemma="sum" pos="ESSE:INF">esse</cc:w>
               <cc:w xml:id="w12364" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w12365" lemma="ideo" pos="ADV">ideo</cc:w>
-              <cc:w xml:id="w12366" lemma="coelum|coelus" pos="N:acc">Coelum</cc:w>
+              <cc:w xml:id="w12366" lemma="coelum|coelus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#coelum">Coelum</persName></cc:w>
               <cc:w xml:id="w12367" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12368" lemma="terra" pos="N:acc">Terram</cc:w>
+              <cc:w xml:id="w12368" lemma="terra" pos="N:acc"><persName type="deity" subtype="theonym" ref="#terra">Terram</persName></cc:w>
               <cc:w xml:id="w12369" lemma="parens" pos="N:nom">parentes</cc:w>
               <cc:w xml:id="w12370" lemma="ut" pos="CS">ut</cc:w>
               <cc:w xml:id="w12371" lemma="et" pos="CC">et</cc:w>
@@ -18264,11 +18264,11 @@ ex se edita in se ipsum consumat.<cc:s n="44" parent_pid="41:2.11;2">
               <cc:w xml:id="w12396" lemma="quoque" pos="ADV">quoque</cc:w>
               <cc:w xml:id="w12397" lemma="testimonium" pos="N:acc">testimonium</cc:w>
               <cc:w xml:id="w12398" lemma="compello" pos="V:SUB">compellant</cc:w>
-              <cc:w xml:id="w12399" lemma="????" pos="????">Cronium</cc:w>
+              <cc:w xml:id="w12399" lemma="Cronius" pos="????"><persName type="deity" subtype="epithet" ref="#chronos">Cronium</persName></cc:w>
               <cc:w xml:id="w12400" lemma="-" pos="V:PTC:nom">dictum</cc:w>
               <cc:w xml:id="w12401" lemma="Graecus" pos="N:voc">graece</cc:w>
               <cc:w xml:id="w12402" lemma="ut" pos="CS">ut</cc:w>
-              <cc:w xml:id="w12403" lemma="????" pos="????">Chronon</cc:w>
+              <cc:w xml:id="w12403" lemma="Chronos" pos="????"><persName type="deity" subtype="theonym" ref="#chronos">Chronon</persName></cc:w>
               <cc:w xml:id="w12404" lemma="aeque" pos="ADV">aeque</cc:w>
               <cc:w xml:id="w12405" lemma="Latinus" pos="ADJ">latini</cc:w>
               <cc:w xml:id="w12406" lemma="vocabulum" pos="N:gen">vocabuli</cc:w>
@@ -18294,7 +18294,7 @@ Chronon; aeque latini vocabuli a sationibus rationem.<cc:s n="45" parent_pid="41
             </cc:s>
 . . . . ut, qui eum procreatorem conjectantur, per eum
 seminalia coeli in terram deferri.<cc:s n="46" parent_pid="41:2.11;2">
-              <cc:w xml:id="w12422" lemma="ops" pos="N:acc">Opem</cc:w>
+              <cc:w xml:id="w12422" lemma="ops" pos="N:acc"><persName type="deity" subtype="theonym" ref="#ops">Opem</persName></cc:w>
               <cc:w xml:id="w12423" lemma="adjungo" pos="V:IND">adjungunt</cc:w>
               <cc:w xml:id="w12424" lemma="qui" pos="REL">quod</cc:w>
               <cc:w xml:id="w12425" lemma="ops" pos="N:acc">opem</cc:w>
@@ -18316,14 +18316,14 @@ semina evadant.<cc:s n="47" parent_pid="41:2.11;2">
             </cc:s> Quae oro, hujus translationem .<cc:s n="48" parent_pid="41:2.11;2">
               <cc:w xml:id="w12438" lemma="pono" pos="V:SUB">ponas</cc:w>
               <cc:w xml:id="w12439" lemma="aut" pos="CC">Aut</cc:w>
-              <cc:w xml:id="w12440" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12440" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w12441" lemma="sum" pos="ESSE:IND">fuit</cc:w>
               <cc:w xml:id="w12442" lemma="aut" pos="CC">aut</cc:w>
               <cc:w xml:id="w12443" lemma="tempus" pos="N:acc">tempus</cc:w>
             </cc:s> . . . .
 ponas. Aut Saturnus fuit, aut tempus.<cc:s n="49" parent_pid="41:2.11;2">
               <cc:w xml:id="w12444" lemma="quomodo" pos="ADV">Quomodo</cc:w>
-              <cc:w xml:id="w12445" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12445" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
             </cc:s> Quomodo Saturnus.<cc:s n="50" parent_pid="41:2.11;2">
               <cc:w xml:id="w12446" lemma="quomodo" pos="ADV">quomodo</cc:w>
               <cc:w xml:id="w12447" lemma="tempus" pos="N:nom">tempus</cc:w>
@@ -18378,7 +18378,7 @@ in tempo .<cc:s n="54" parent_pid="41:2.11;2">
               <cc:w xml:id="w12487" lemma="coloro" pos="V:INF">colorare</cc:w>
             </cc:s> . . . Quid sibi vult intellectio ista, nisi foedas
 materias mentitis argumentationibus colorare?<cc:s n="55" parent_pid="41:2.11;2">
-              <cc:w xml:id="w12488" lemma="????" pos="????">Saturnum</cc:w>
+              <cc:w xml:id="w12488" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnum</persName></cc:w>
               <cc:w xml:id="w12489" lemma="neque" pos="CC">neque</cc:w>
               <cc:w xml:id="w12490" lemma="ideo" pos="ADV">ideo</cc:w>
               <cc:w xml:id="w12491" lemma="qui" pos="REL">qui</cc:w>
@@ -18403,7 +18403,7 @@ tempus facis, jam nec hominem vis fuisse.<cc:s n="58" parent_pid="41:2.11;2">
             </cc:s> Pla .<cc:s n="59" parent_pid="41:2.11;2">
               <cc:w xml:id="w12505" lemma="????" pos="????">s</cc:w>
               <cc:w xml:id="w12506" lemma="omnino" pos="ADV">omnino</cc:w>
-              <cc:w xml:id="w12507" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12507" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w12508" lemma="in" pos="PREP">in</cc:w>
               <cc:w xml:id="w12509" lemma="terra" pos="N:abl">terris</cc:w>
               <cc:w xml:id="w12510" lemma="humanus" pos="ADJ">humanae</cc:w>
@@ -18435,7 +18435,7 @@ fingi quodvis, quod non fuerit omnino; vacat fingendi
 locus, ubi veritas est.<cc:s n="61" parent_pid="41:2.11;2">
               <cc:w xml:id="w12530" lemma="cum" pos="PREP">Cum</cc:w>
               <cc:w xml:id="w12531" lemma="autem" pos="ADV">autem</cc:w>
-              <cc:w xml:id="w12532" lemma="????" pos="????">Saturnum</cc:w>
+              <cc:w xml:id="w12532" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnum</persName></cc:w>
               <cc:w xml:id="w12533" lemma="consto" pos="V:IND">constat</cc:w>
               <cc:w xml:id="w12534" lemma="vivo" pos="V:INF">vixisse</cc:w>
               <cc:w xml:id="w12535" lemma="frustra" pos="ADV">frustra</cc:w>
@@ -18464,7 +18464,7 @@ neque tempus defendi potest.<cc:s n="62" parent_pid="41:2.11;2">
               <cc:w xml:id="w12554" lemma="littera" pos="N:acc">litteras</cc:w>
               <cc:w xml:id="w12555" lemma="vester" pos="POSS">vestras</cc:w>
               <cc:w xml:id="w12556" lemma="usquequaque" pos="ADV">usquequaque</cc:w>
-              <cc:w xml:id="w12557" lemma="????" pos="????">Saturni</cc:w>
+              <cc:w xml:id="w12557" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturni</persName></cc:w>
               <cc:w xml:id="w12558" lemma="census" pos="N:gen">census</cc:w>
               <cc:w xml:id="w12559" lemma="lego" pos="V:IND">legimus</cc:w>
               <cc:w xml:id="w12560" lemma="apud" pos="PREP">apud</cc:w>
@@ -18530,12 +18530,12 @@ ut Salii vocant.<cc:s n="66" parent_pid="41:2.11;2">
               <cc:w xml:id="w12608" lemma="mons" pos="N:nom">Mons</cc:w>
               <cc:w xml:id="w12609" lemma="qui" pos="REL">quem</cc:w>
               <cc:w xml:id="w12610" lemma="colo" pos="V:IND">coluerat</cc:w>
-              <cc:w xml:id="w12611" lemma="Saturnius" pos="ADJ">Saturnius</cc:w>
+              <cc:w xml:id="w12611" lemma="Saturnius" pos="ADJ"><rs type="deity_derived" subtype="adjective" ref="saturnus">Saturnius</rs></cc:w>
               <cc:w xml:id="w12612" lemma="dico" pos="V:PTC:nom">dictus</cc:w>
               <cc:w xml:id="w12613" lemma="urbs" pos="N:nom">urbs</cc:w>
               <cc:w xml:id="w12614" lemma="qui" pos="REL">quam</cc:w>
               <cc:w xml:id="w12615" lemma="depalo" pos="V:IND">depalaverat</cc:w>
-              <cc:w xml:id="w12616" lemma="Saturnia|Saturnius" pos="N:nom">Saturnia</cc:w>
+              <cc:w xml:id="w12616" lemma="Saturnia|Saturnius" pos="N:nom"><rs type="deity_derived" subtype="noun" ref="saturnus">Saturnia</rs></cc:w>
               <cc:w xml:id="w12617" lemma="usque" pos="ADV">usque</cc:w>
               <cc:w xml:id="w12618" lemma="nunc" pos="ADV">nunc</cc:w>
               <cc:w xml:id="w12619" lemma="sum" pos="ESSE:IND">est</cc:w>
@@ -18543,7 +18543,7 @@ ut Salii vocant.<cc:s n="66" parent_pid="41:2.11;2">
               <cc:w xml:id="w12621" lemma="denique" pos="ADV">denique</cc:w>
               <cc:w xml:id="w12622" lemma="Italia" pos="N:nom">Italia</cc:w>
               <cc:w xml:id="w12623" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12624" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w12624" lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w12625" lemma="voco" pos="V:IND">vocabatur</cc:w>
               <cc:w xml:id="w12626" lemma="talis" pos="ADJ">tali</cc:w>
               <cc:w xml:id="w12627" lemma="testis" pos="N:abl">teste</cc:w>
@@ -18555,7 +18555,7 @@ ut Salii vocant.<cc:s n="66" parent_pid="41:2.11;2">
               <cc:w xml:id="w12633" lemma="etiamsi" pos="CS">etiamsi</cc:w>
               <cc:w xml:id="w12634" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w12635" lemma="origo" pos="N:abl">origine</cc:w>
-              <cc:w xml:id="w12636" lemma="????" pos="????">Saturni</cc:w>
+              <cc:w xml:id="w12636" lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturni</persName></cc:w>
               <cc:w xml:id="w12637" lemma="dubito" pos="V:IND">dubitatur</cc:w>
               <cc:w xml:id="w12638" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w12639" lemma="actus" pos="N:abl">actu</cc:w>
@@ -18575,7 +18575,7 @@ hominem illum fuisse.<cc:s n="67" parent_pid="41:2.11;2">
               <cc:w xml:id="w12645" lemma="ita" pos="ADV">Ita</cc:w>
               <cc:w xml:id="w12646" lemma="si" pos="CS">si</cc:w>
               <cc:w xml:id="w12647" lemma="homo" pos="N:nom">homo</cc:w>
-              <cc:w xml:id="w12648" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12648" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w12649" lemma="procul" pos="ADV">procul</cc:w>
               <cc:w xml:id="w12650" lemma="dubius" pos="ADJ:abl">dubio</cc:w>
               <cc:w xml:id="w12651" lemma="de" pos="PREP">de</cc:w>
@@ -18699,7 +18699,7 @@ ut cujuslibet novi viri aspectu quasi divino commoverentur,
 nedum et regis, et quidem primi.<cc:s n="76" parent_pid="41:2.11;2">
               <cc:w xml:id="w12747" lemma="adhuc" pos="ADV">Adhuc</cc:w>
               <cc:w xml:id="w12748" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12749" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w12749" lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w12750" lemma="????" pos="????">immorabor</cc:w>
               <cc:w xml:id="w12751" lemma="qui" pos="REL">quod</cc:w>
               <cc:w xml:id="w12752" lemma="et" pos="CC">et</cc:w>
@@ -18757,7 +18757,7 @@ vocabula daemoniorum vatibus induistis.<cc:s n="79" parent_pid="41:2.11;2">
               <cc:w xml:id="w12794" lemma="hic" pos="DIMOS">hunc</cc:w>
               <cc:w xml:id="w12795" lemma="sensum|sensus" pos="N:acc">sensum</cc:w>
               <cc:w xml:id="w12796" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12797" lemma="????" pos="????">Saturni</cc:w>
+              <cc:w xml:id="w12797" lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturni</persName></cc:w>
               <cc:w xml:id="w12798" lemma="prosapia" pos="N:abl">prosapia</cc:w>
               <cc:w xml:id="w12799" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w12800" lemma="res" pos="N:abl">rebus</cc:w>
@@ -18773,14 +18773,14 @@ vocabula daemoniorum vatibus induistis.<cc:s n="79" parent_pid="41:2.11;2">
               <cc:w xml:id="w12810" lemma="prior" pos="ADJ:COM">prioribus</cc:w>
               <cc:w xml:id="w12811" lemma="accido" pos="V:IND">accidit</cc:w>
               <cc:w xml:id="w12812" lemma="regno" pos="V:IND">regnavit</cc:w>
-              <cc:w xml:id="w12813" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w12813" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w12814" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12815" lemma="Titan" pos="N:nom">Titan</cc:w>
+              <cc:w xml:id="w12815" lemma="Titan" pos="N:nom"><persName type="deity" subtype="theonym" ref="#titan">Titan</persName></cc:w>
               <cc:w xml:id="w12816" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w12817" lemma="????" pos="????">Jamfetus</cc:w>
-              <cc:w xml:id="w12818" lemma="terra" pos="N:gen">Terrae</cc:w>
+              <cc:w xml:id="w12818" lemma="terra" pos="N:gen"><persName type="deity" subtype="theonym" ref="#terra">Terrae</persName></cc:w>
               <cc:w xml:id="w12819" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12820" lemma="coelum|coelus" pos="N:gen">Coeli</cc:w>
+              <cc:w xml:id="w12820" lemma="coelum|coelus" pos="N:gen"><persName type="deity" subtype="theonym" ref="#coelum">Coeli</persName></cc:w>
               <cc:w xml:id="w12821" lemma="fortis" pos="ADJ:SUP">fortissimi</cc:w>
               <cc:w xml:id="w12822" lemma="filius" pos="N:nom">filii</cc:w>
             </cc:s> Ea senario
@@ -18826,9 +18826,9 @@ aetatis, fides adjacet.
             <cc:s n="1" parent_pid="41:2.12;2">
               <cc:w xml:id="w12842" lemma="satis" pos="ADV">Satis</cc:w>
               <cc:w xml:id="w12843" lemma="de" pos="PREP">de</cc:w>
-              <cc:w xml:id="w12844" lemma="????" pos="????">Saturno</cc:w>
+              <cc:w xml:id="w12844" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturno</persName></cc:w>
               <cc:w xml:id="w12845" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w12846" lemma="prosapia" pos="N:abl">Prosapia</cc:w>
+              <cc:w xml:id="w12846" lemma="prosapia" pos="N:abl"><persName type="deity" subtype="theonym" ref="#prosapia">Prosapia</persName></cc:w>
               <cc:w xml:id="w12847" lemma="is" pos="PRON">ejus</cc:w>
             </cc:s>
 Satis de Saturno et Prosapia ejus .<cc:s n="2" parent_pid="41:2.12;2">
@@ -19207,9 +19207,9 @@ proponat ipsius merita.<cc:s n="38" parent_pid="41:2.12;2">
               <cc:w xml:id="w13140" lemma="incestus" pos="ADJ">incestorum</cc:w>
             </cc:s>
 . . . . . . . . litatis, valent ad suffragium divinitatis, incestorum.<cc:s n="40" parent_pid="41:2.12;2">
-              <cc:w xml:id="w13141" lemma="ops" pos="N:acc">Opem</cc:w>
+              <cc:w xml:id="w13141" lemma="ops" pos="N:acc"><persName type="deity" subtype="theonym" ref="#ops">Opem</persName></cc:w>
               <cc:w xml:id="w13142" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w13143" lemma="????" pos="????">Saturnum</cc:w>
+              <cc:w xml:id="w13143" lemma="saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnum</persName></cc:w>
               <cc:w xml:id="w13144" lemma="frater" pos="N:nom">fratres</cc:w>
               <cc:w xml:id="w13145" lemma="recipio" pos="V:IND">recepistis</cc:w>
             </cc:s>
@@ -19312,7 +19312,7 @@ Tam pius pater, quam pius filius .<cc:s n="51" parent_pid="41:2.12;2">
               <cc:w xml:id="w13219" lemma="duo" pos="ADJ:NUM">duos</cc:w>
               <cc:w xml:id="w13220" lemma="culleus" pos="N:acc">culleos</cc:w>
               <cc:w xml:id="w13221" lemma="divido" pos="V:INF">dividi</cc:w>
-              <cc:w xml:id="w13222" lemma="Jovis|Jupiter" pos="N:acc">Jovem</cc:w>
+              <cc:w xml:id="w13222" lemma="Jovis|Jupiter" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouem</persName></cc:w>
               <cc:w xml:id="w13223" lemma="decet" pos="V:IND">decuit</cc:w>
             </cc:s> . . . . . . m tunc legibus
 ageretur, in duos culleos dividi Jovem decuit .<cc:s n="52" parent_pid="41:2.12;2">
@@ -19462,7 +19462,7 @@ quanto deterior, qui non melior?<cc:s n="72" parent_pid="41:2.12;2">
               <cc:w xml:id="w13330" lemma="privo" pos="V:PTC:abl">privato</cc:w>
               <cc:w xml:id="w13331" lemma="enim" pos="ADV">enim</cc:w>
               <cc:w xml:id="w13332" lemma="titulus" pos="N:abl">titulo</cc:w>
-              <cc:w xml:id="w13333" lemma="Jovis|Jupiter" pos="N:acc">Jovem</cc:w>
+              <cc:w xml:id="w13333" lemma="Jovis|Jupiter" pos="N:acc"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouem</persName></cc:w>
               <cc:w xml:id="w13334" lemma="bonus" pos="ADJ">optimum</cc:w>
             </cc:s> privato enim titulo
 Jovem optimum .<cc:s n="73" parent_pid="41:2.12;2">
@@ -19471,7 +19471,7 @@ Jovem optimum .<cc:s n="73" parent_pid="41:2.12;2">
               <cc:w xml:id="w13337" lemma="sum" pos="ESSE:IND">est</cc:w>
               <cc:w xml:id="w13338" lemma="????" pos="????">Virgilii</cc:w>
               <cc:w xml:id="w13339" lemma="aequus" pos="ADJ">aequus</cc:w>
-              <cc:w xml:id="w13340" lemma="Jupiter" pos="N:nom">Jupiter</cc:w>
+              <cc:w xml:id="w13340" lemma="Jupiter" pos="N:nom"><persName type="deity" subtype="theonym" ref="#iuppiter">Iupiter</persName></cc:w>
               <cc:w xml:id="w13341" lemma="????" pos="????">optimus</cc:w>
             </cc:s> . . . . . tis, et est Virgilii aequus Jupiter
 optimus.<cc:s n="74" parent_pid="41:2.12;2">
@@ -19541,7 +19541,7 @@ specie adjiciam.<cc:s n="2" parent_pid="41:2.13;2">
               <cc:w xml:id="w13387" lemma="de" pos="PREP">De</cc:w>
               <cc:w xml:id="w13388" lemma="ipse" pos="DET">ipso</cc:w>
               <cc:w xml:id="w13389" lemma="quidem" pos="ADV">quidem</cc:w>
-              <cc:w xml:id="w13390" lemma="Hercules" pos="N:abl">Hercule</cc:w>
+              <cc:w xml:id="w13390" lemma="Hercules" pos="N:abl"><persName type="deity" subtype="theonym" ref="#hercules">Hercule</persName></cc:w>
             </cc:s> De ipso quidem Hercule .<cc:s n="3" parent_pid="41:2.13;2">
               <cc:w xml:id="w13391" lemma="ma" pos="EXCL">ma</cc:w>
               <cc:w xml:id="w13392" lemma="????" pos="????">responsionis</cc:w>
@@ -19677,7 +19677,7 @@ agnulum Byrsae Cartha .<cc:s n="18" parent_pid="41:2.13;2">
               <cc:w xml:id="w13492" lemma="magis" pos="ADV">magis</cc:w>
               <cc:w xml:id="w13493" lemma="Scipio" pos="N:nom">Scipio</cc:w>
               <cc:w xml:id="w13494" lemma="qui" pos="REL">quam</cc:w>
-              <cc:w xml:id="w13495" lemma="Hercules" pos="N:gen">Herculis</cc:w>
+              <cc:w xml:id="w13495" lemma="Hercules" pos="N:gen"><persName type="deity" subtype="theonym" ref="#hercules">Herculis</persName></cc:w>
               <cc:w xml:id="w13496" lemma="ob" pos="PREP">ob</cc:w>
             </cc:s> . . . . re. Quo magis Scipio,
 quam Herculis, ob .<cc:s n="19" parent_pid="41:2.13;2">
@@ -19687,7 +19687,7 @@ quam Herculis, ob .<cc:s n="19" parent_pid="41:2.13;2">
               <cc:w xml:id="w13499" lemma="adjicio" pos="V:IMP">Adjicite</cc:w>
               <cc:w xml:id="w13500" lemma="potius" pos="ADV">potius</cc:w>
               <cc:w xml:id="w13501" lemma="titulus" pos="N:gen">tituli</cc:w>
-              <cc:w xml:id="w13502" lemma="????" pos="????">Hercula</cc:w>
+              <cc:w xml:id="w13502" lemma="hercules" pos="????"><persName type="deity" subtype="theonym" ref="#hercules">Hercula</persName></cc:w>
             </cc:s> Adjicite potius
 tituli Hercula .<cc:s n="21" parent_pid="41:2.13;2">
               <cc:w xml:id="w13503" lemma="????" pos="????">rum</cc:w>
@@ -19790,9 +19790,9 @@ vitam recurasse .<cc:s n="31" parent_pid="41:2.13;2">
               <cc:w xml:id="w13579" lemma="tam" pos="ADV">tam</cc:w>
               <cc:w xml:id="w13580" lemma="homo" pos="N:nom">homo</cc:w>
               <cc:w xml:id="w13581" lemma="qui" pos="REL">quam</cc:w>
-              <cc:w xml:id="w13582" lemma="Jovis|Jupiter" pos="N:gen">Jovis</cc:w>
+              <cc:w xml:id="w13582" lemma="Jovis|Jupiter" pos="N:gen"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouis</persName></cc:w>
               <cc:w xml:id="w13583" lemma="nepos" pos="N:nom">nepos</cc:w>
-              <cc:w xml:id="w13584" lemma="????" pos="????">Saturni</cc:w>
+              <cc:w xml:id="w13584" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturni</persName></cc:w>
               <cc:w xml:id="w13585" lemma="pronepos" pos="N:nom">pronepos</cc:w>
             </cc:s> . . filius, tam homo, quam Jovis nepos,
 Saturni pronepos .<cc:s n="32" parent_pid="41:2.13;2">
@@ -19808,7 +19808,7 @@ Saturni pronepos .<cc:s n="32" parent_pid="41:2.13;2">
 Argivus Socrates detulit .<cc:s n="33" parent_pid="41:2.13;2">
               <cc:w xml:id="w13594" lemma="-" pos="V:PTC:nom">repertum</cc:w>
               <cc:w xml:id="w13595" lemma="????" pos="????">turpius</cc:w>
-              <cc:w xml:id="w13596" lemma="Jovis|Jupiter" pos="N:abl">Jove</cc:w>
+              <cc:w xml:id="w13596" lemma="Jovis|Jupiter" pos="N:abl"><persName type="deity" subtype="theonym" ref="#iuppiter">Ioue</persName></cc:w>
               <cc:w xml:id="w13597" lemma="-" pos="V:PTC:acc">educatum</cc:w>
               <cc:w xml:id="w13598" lemma="caninus" pos="ADJ:abl">canino</cc:w>
               <cc:w xml:id="w13599" lemma="scilicet" pos="ADV">scilicet</cc:w>
@@ -19824,7 +19824,7 @@ educatum, canino scilicet ubere .<cc:s n="34" parent_pid="41:2.13;2">
             </cc:s> . . . . . nemo negare potest;
 fulmine haustus est.<cc:s n="35" parent_pid="41:2.13;2">
               <cc:w xml:id="w13607" lemma="malus" pos="ADJ">Malus</cc:w>
-              <cc:w xml:id="w13608" lemma="Jupiter" pos="N:nom">Jupiter</cc:w>
+              <cc:w xml:id="w13608" lemma="Jupiter" pos="N:nom"><persName type="deity" subtype="theonym" ref="#iuppiter">Iupiter</persName></cc:w>
             </cc:s> Malus Jupiter, .<cc:s n="36" parent_pid="41:2.13;2">
               <cc:w xml:id="w13609" lemma="sus" pos="N:nom">sus</cc:w>
               <cc:w xml:id="w13610" lemma="sum" pos="ESSE:IND">est</cc:w>
@@ -19902,7 +19902,7 @@ bestiam ediderat iisdem quasi scalis ad coelum erupisse.<cc:s n="44" parent_pid=
 Et tamen Athenienses scient ejusmodi deis
 sacrificare.<cc:s n="45" parent_pid="41:2.13;2">
               <cc:w xml:id="w13666" lemma="nam" pos="CC">Nam</cc:w>
-              <cc:w xml:id="w13667" lemma="????" pos="????">Aesculapio</cc:w>
+              <cc:w xml:id="w13667" lemma="Aesculapius" pos="????"><persName type="deity" subtype="theonym" ref="#aesculapius">Aesculapio</persName></cc:w>
               <cc:w xml:id="w13668" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13669" lemma="mater" pos="N:dat">matri</cc:w>
               <cc:w xml:id="w13670" lemma="inter" pos="PREP">inter</cc:w>
@@ -19973,14 +19973,14 @@ sidera sepelistis, et audaciter dei .<cc:s n="2" parent_pid="41:2.14;2">
               <cc:w xml:id="w13716" lemma="dignus" pos="ADJ">digni</cc:w>
               <cc:w xml:id="w13717" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w13718" lemma="coelum|coelus" pos="N:abl">coelo</cc:w>
-              <cc:w xml:id="w13719" lemma="Castor|castor/is" pos="N:nom">Castores</cc:w>
+              <cc:w xml:id="w13719" lemma="Castor|castor/is" pos="N:nom"><persName type="deity" subtype="theonym" ref="#saturnus">Castores</persName></cc:w>
               <cc:w xml:id="w13720" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13721" lemma="????" pos="????">Perseus</cc:w>
               <cc:w xml:id="w13722" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13723" lemma="????" pos="????">Erigona</cc:w>
               <cc:w xml:id="w13724" lemma="quemadmodum" pos="ADV">quemadmodum</cc:w>
               <cc:w xml:id="w13725" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w13726" lemma="Jovis|Jupiter" pos="N:gen">Jovis</cc:w>
+              <cc:w xml:id="w13726" lemma="Jovis|Jupiter" pos="N:gen"><persName type="deity" subtype="theonym" ref="#iuppiter">Iouis</persName></cc:w>
               <cc:w xml:id="w13727" lemma="expleo" pos="V:PTC:nom">expletus</cc:w>
             </cc:s> . . tratis. Sic opinor
 digni de coelo Castores et Perseus et Erigona, quemadmodum
@@ -20036,14 +20036,14 @@ vultis .<cc:s n="7" parent_pid="41:2.14;2">
             </cc:s> . . . dius, qui animam corpore viduet, quem
 intra muros cludi non permittendo damnastis.<cc:s n="8" parent_pid="41:2.14;2">
               <cc:w xml:id="w13768" lemma="item" pos="ADV">Item</cc:w>
-              <cc:w xml:id="w13769" lemma="????" pos="????">Caeculus</cc:w>
+              <cc:w xml:id="w13769" lemma="caeculus" pos="????"><persName type="deity" subtype="theonym" ref="#caeculus">Caeculus</persName></cc:w>
               <cc:w xml:id="w13770" lemma="qui" pos="REL">qui</cc:w>
               <cc:w xml:id="w13771" lemma="oculus" pos="N:acc">oculos</cc:w>
               <cc:w xml:id="w13772" lemma="sensus" pos="N:abl">sensu</cc:w>
               <cc:w xml:id="w13773" lemma="????" pos="????">exani</cc:w>
             </cc:s> Item
 Caeculus, qui oculos sensu exani .<cc:s n="9" parent_pid="41:2.14;2">
-              <cc:w xml:id="w13774" lemma="????" pos="????">Orbana</cc:w>
+              <cc:w xml:id="w13774" lemma="orbana" pos="????">-<persName type="deity" subtype="theonym" ref="#orbana">Orbana</persName></cc:w>
               <cc:w xml:id="w13775" lemma="qui" pos="REL">quae</cc:w>
               <cc:w xml:id="w13776" lemma="in" pos="PREP">in</cc:w>
               <cc:w xml:id="w13777" lemma="orbitas" pos="N:acc">orbitatem</cc:w>
@@ -20051,7 +20051,7 @@ Caeculus, qui oculos sensu exani .<cc:s n="9" parent_pid="41:2.14;2">
               <cc:w xml:id="w13779" lemma="exstinguo" pos="V:SUB">exstinguat</cc:w>
               <cc:w xml:id="w13780" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13781" lemma="ipse" pos="DET">ipsius</cc:w>
-              <cc:w xml:id="w13782" lemma="mors" pos="N:gen">Mortis</cc:w>
+              <cc:w xml:id="w13782" lemma="mors" pos="N:gen"><persName type="deity" subtype="theonym" ref="#mors">Mortis</persName></cc:w>
             </cc:s> . . . Orbana, quae in
 orbitatem semina exstinguat, et ipsius Mortis .<cc:s n="10" parent_pid="41:2.14;2">
               <cc:w xml:id="w13783" lemma="ut" pos="CS">Ut</cc:w>
@@ -20070,9 +20070,9 @@ deos ar .<cc:s n="11" parent_pid="41:2.14;2">
               <cc:w xml:id="w13793" lemma="pater" pos="N:acc">patrem</cc:w>
               <cc:w xml:id="w13794" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13795" lemma="divus" pos="ADJ">diva</cc:w>
-              <cc:w xml:id="w13796" lemma="????" pos="????">Arquis</cc:w>
+              <cc:w xml:id="w13796" lemma="arquus" pos="????"><persName type="deity" subtype="theonym" ref="#arquus">Arquis</persName></cc:w>
               <cc:w xml:id="w13797" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w13798" lemma="lana" pos="N:nom">Lana</cc:w>
+              <cc:w xml:id="w13798" lemma="lana" pos="N:nom"><persName type="deity" subtype="theonym" ref="#lana">Lana</persName></cc:w>
               <cc:w xml:id="w13799" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13800" lemma="mons" pos="N:gen">montium</cc:w>
               <cc:w xml:id="w13801" lemma="????" pos="????">Septemontium</cc:w>
@@ -20101,10 +20101,10 @@ locis aras vel aedes habent, praeterea .<cc:s n="13" parent_pid="41:2.14;2">
             </cc:s> . . . in alieno
 loco aut mercedibus habitant.<cc:s n="14" parent_pid="41:2.14;2">
               <cc:w xml:id="w13819" lemma="taceo" pos="V:IND">Taceo</cc:w>
-              <cc:w xml:id="w13820" lemma="ascensus" pos="N:acc">Ascensum</cc:w>
+              <cc:w xml:id="w13820" lemma="ascensus" pos="N:acc"><persName type="deity" subtype="theonym" ref="#ascensus">Ascensum</persName></cc:w>
             </cc:s> Taceo Ascensum .<cc:s n="15" parent_pid="41:2.14;2">
               <cc:w xml:id="w13821" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w13822" lemma="????" pos="????">Levicolam</cc:w>
+              <cc:w xml:id="w13822" lemma="leuicola" pos="????"><persName type="deity" subtype="theonym" ref="#leuicola">Leuicolam</persName></cc:w>
               <cc:w xml:id="w13823" lemma="a" pos="PREP">a</cc:w>
               <cc:w xml:id="w13824" lemma="clive|clivis|clivos|clivum|clivus" pos="N:abl">clivis</cc:w>
               <cc:w xml:id="w13825" lemma="taceo" pos="V:IND">taceo</cc:w>
@@ -20113,12 +20113,12 @@ loco aut mercedibus habitant.<cc:s n="14" parent_pid="41:2.14;2">
               <cc:w xml:id="w13828" lemma="a" pos="PREP">a</cc:w>
               <cc:w xml:id="w13829" lemma="foris" pos="N:abl">foribus</cc:w>
               <cc:w xml:id="w13830" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w13831" lemma="????" pos="????">Cardeam</cc:w>
+              <cc:w xml:id="w13831" lemma="cardea" pos="????"><persName type="deity" subtype="theonym" ref="#cardea">Cardeam</persName></cc:w>
               <cc:w xml:id="w13832" lemma="a" pos="PREP">a</cc:w>
               <cc:w xml:id="w13833" lemma="cardo" pos="N:abl">cardinibus</cc:w>
               <cc:w xml:id="w13834" lemma="et" pos="CC">et</cc:w>
               <cc:w xml:id="w13835" lemma="limen" pos="N:gen">liminum</cc:w>
-              <cc:w xml:id="w13836" lemma="????" pos="????">Limentinum</cc:w>
+              <cc:w xml:id="w13836" lemma="limentinus" pos="????"><persName type="deity" subtype="theonym" ref="#limentinus">Limentinum</persName></cc:w>
               <cc:w xml:id="w13837" lemma="sive" pos="CC">sive</cc:w>
               <cc:w xml:id="w13838" lemma="qui" pos="REL">qui</cc:w>
               <cc:w xml:id="w13839" lemma="alius" pos="PRON">alii</cc:w>
@@ -20552,7 +20552,7 @@ Misera adversus fata non valuit.<cc:s n="2" parent_pid="41:2.16;3">
               <cc:w xml:id="w14146" lemma="Carthago" pos="N:acc">Carthaginem</cc:w>
               <cc:w xml:id="w14147" lemma="se" pos="PRON">sibi</cc:w>
               <cc:w xml:id="w14148" lemma="quantus" pos="PRON">quantum</cc:w>
-              <cc:w xml:id="w14149" lemma="????" pos="????">Larentinae</cc:w>
+              <cc:w xml:id="w14149" lemma="Larentina" pos="????"><persName type="deity" subtype="theonym" ref="#larentina">Larentinae</persName></cc:w>
             </cc:s> Nec tamen tantum
 <pb n="0607B"/>
 honoris Romani satis decreverint, ut dedentibus
@@ -20567,13 +20567,13 @@ Carthaginem sibi, quantum Larentinae.<cc:s n="3" parent_pid="41:2.16;3">
 conferendi in pote .<cc:s n="4" parent_pid="41:2.16;3">
               <cc:w xml:id="w14156" lemma="????" pos="????">uit</cc:w>
               <cc:w xml:id="w14157" lemma="enim" pos="ADV">enim</cc:w>
-              <cc:w xml:id="w14158" lemma="Jupiter" pos="N:nom">Jupiter</cc:w>
+              <cc:w xml:id="w14158" lemma="Jupiter" pos="N:nom"><persName type="deity" subtype="theonym" ref="#iuppiter">Iupiter</persName></cc:w>
               <cc:w xml:id="w14159" lemma="Crete|creta" pos="N:gen">Cretae</cc:w>
               <cc:w xml:id="w14160" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w14161" lemma="????" pos="????">Saturnus</cc:w>
+              <cc:w xml:id="w14161" lemma="Saturnus" pos="????"><persName type="deity" subtype="theonym" ref="#saturnus">Saturnus</persName></cc:w>
               <cc:w xml:id="w14162" lemma="Italia" pos="N:gen">Italiae</cc:w>
               <cc:w xml:id="w14163" lemma="et" pos="CC">et</cc:w>
-              <cc:w xml:id="w14164" lemma="????" pos="????">Isis</cc:w>
+              <cc:w xml:id="w14164" lemma="Isis" pos="????"><persName type="deity" subtype="theonym" ref="#isis">Isis</persName></cc:w>
               <cc:w xml:id="w14165" lemma="Aegyptus" pos="N:abl">Aegypto</cc:w>
             </cc:s> . . . uit enim Jupiter Cretae et Saturnus
 Italiae et Isis Aegypto .<cc:s n="5" parent_pid="41:2.16;3">
@@ -20635,7 +20635,7 @@ in urbes suas tueri .<cc:s n="11" parent_pid="41:2.16;3">
               <cc:w xml:id="w14209" lemma="Athena" pos="N:acc">Athenas</cc:w>
               <cc:w xml:id="w14210" lemma="a" pos="PREP">a</cc:w>
               <cc:w xml:id="w14211" lemma="Xerxes" pos="N:abl">Xerxe</cc:w>
-              <cc:w xml:id="w14212" lemma="Minerva" pos="N:nom">Minerva</cc:w>
+              <cc:w xml:id="w14212" lemma="Minerva" pos="N:nom"><persName type="deity" subtype="theonym" ref="#minerua">Minerua</persName></cc:w>
               <cc:w xml:id="w14213" lemma="non" pos="ADV">non</cc:w>
               <cc:w xml:id="w14214" lemma="defendo" pos="V:IND">defendit</cc:w>
             </cc:s> . . . . . . potuissent. Si Romanis
@@ -20646,8 +20646,8 @@ non defendit?<cc:s n="12" parent_pid="41:2.16;3">
               <cc:w xml:id="w14217" lemma="????" pos="????">Delfos</cc:w>
               <cc:w xml:id="w14218" lemma="de" pos="PREP">de</cc:w>
               <cc:w xml:id="w14219" lemma="manus" pos="N:abl">manu</cc:w>
-              <cc:w xml:id="w14220" lemma="????" pos="????">Pyrrhi</cc:w>
-              <cc:w xml:id="w14221" lemma="Apollo" pos="N:nom">Apollo</cc:w>
+              <cc:w xml:id="w14220" lemma="Pyrrhus" pos="????"><persName type="deity" subtype="theonym" ref="#pyrrhus">Pyrrhi</persName></cc:w>
+              <cc:w xml:id="w14221" lemma="Apollo" pos="N:nom"><persName type="deity" subtype="theonym" ref="#apollo">Apollo</persName></cc:w>
               <cc:w xml:id="w14222" lemma="non" pos="ADV">non</cc:w>
               <cc:w xml:id="w14223" lemma="eruo" pos="V:IND">eruit</cc:w>
             </cc:s> vel cur Delfos de manu Pyrrhi Apollo
